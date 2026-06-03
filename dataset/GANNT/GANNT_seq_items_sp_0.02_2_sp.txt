@@ -1,0 +1,86 @@
+1	creat new task start date end date task activ person resourc expect complet specifi time frame 1 2 3 4 5 6 7 8 9 10 11 104 105 106 107 111 112 114 168 169 176 177 178 191 192 199 200 205 211 220 239
+2	delet task delet exist task associ inform link task knowledg resourc suppos work 3 8 12 13 14 15 16 17 115 117 222 251 255 256 257 262
+3	maintain task properti edit updat task properti start end date name progress complet 3 4 5 6 9 18 19 20 21 22 23 111 119 168 169 174 200 264 273
+4	add remov task subtask task subtask anoth task subtask task 3 24 25 26 27 110 121 122 150 278 279 284 287 289 293 296
+5	handl mileston mileston special task task timefram specifi time complet task mileston event releas date softwar event timefram 3 5 9 10 11 28 29 30 31 110 116 123 235 239 241 302
+6	creat resourc person gantt project support person resourc person name holiday vacat day person assign work task 1 3 7 8 17 22 32 33 34 35 36 37 210 211 213 214 215 218 223 263 274 306 315 316 319 323 324 325
+7	delet resourc person delet person associ inform depend task person suppos work 3 7 8 12 13 14 16 17 38 114 210 212 213 216 218 221 252 255 256 262 337
+8	maintain resourc properti resourc rang properti name holiday 8 18 19 22 34 219 264 265 274
+9	add remov task link task link anoth indic sequenc link task task task start task complet start date task end date task 3 4 5 6 9 15 24 25 27 39 110 111 112 113 118 122 149 150 152 167 168 172 176 178 191 199 200 205 257 258 260 278 279 284 287
+10	add remov resourc task depend depend task resourc indic resourc suppos complet task task work multipl person person work multipl task depend annot captur mani hour person suppos work task daili basi 3 7 8 9 16 17 24 25 38 39 40 41 42 110 115 127 128 210 212 213 216 217 219 220 222 225 235 262 263 279 287 288 337 339 345 354 355 356 357
+11	chang task begin end time manual user chang chang start end date edit properti bar gui 3 4 5 6 11 19 20 43 44 45 46 47 113 131 156 168 169 174 200 201 272 358 359 360 363 364 369 370 373 374 375 376 379
+12	chang task begin end time automat depend chang start end date chang automat link among task chang 3 4 5 6 11 15 38 43 44 48 49 113 130 131 156 168 169 174 182 183 194 200 201 203 204 206 208 245 247 250 257 259 261 338 340 346 358 359 360 364 365 369 370 373 374 375 396 397 398 399
+13	chang task begin end time automat depend chang start end date chang automat subtask chang 3 4 5 6 11 26 38 43 44 48 113 131 156 168 169 174 182 183 194 200 201 203 204 206 208 245 247 250 297 338 340 346 358 359 360 362 364 365 369 370 373 374 375 396 397 398
+14	prevent circular depend link among task circular task depend task task alreadi depend task 3 15 38 49 110 127 149 151 152 257 259 261 337 399
+15	show critic path critic path indic task project delay delay 3 33 39 50 51 52 125 402
+16	add remov holiday vacat day holiday vacat day properti person resourc chang inform chang avail person certain day 7 8 14 19 24 25 34 35 36 43 53 211 226 265 279 315 316 319 323 324 361 363 366 371 403
+17	show resourc util underus overus person task assign person indic person receiv task handl person hour task task exceed hour day avail person due holiday vacat day indic person work hour day 3 7 8 17 28 34 35 36 37 39 42 50 53 54 110 114 126 209 210 213 214 215 315 316 319 323 324 326 401 403
+1	creat new task task manag pass constructor task manag turn take care resourc alloc use resourc assign collect 1 2 3 8 37 55 56 57 58 59 60 61 104 105 106 107 110 133 224 227 228 232 233 331 417 420 422 424 434
+1	task start specifi start date task take gantt calendar 3 4 5 10 32 57 62 111 116 124 134 159 167 168 172 176 184 187 237 238 240 307 416 418 419
+1	task end specifi start date task take gantt calendar 3 4 5 6 10 32 57 62 113 116 124 134 159 167 168 172 176 184 187 237 238 240 307 416 418 419
+1	task durat specifi durat task take task length 3 10 57 63 64 110 116 134 136 236
+2	delet task calendar gantt project delet task adjust alloc resourc link task take place interfac follow mut tree node gantt tree node task node adjust task bound algorithm 3 8 12 15 32 33 57 59 62 65 66 67 68 69 70 71 124 134 137 139 140 141 161 163 217 251 257 306 308 309 310 311 420 451 452 453 457 458 459 460 464 466
+2	delet task gantt project gantt tree node mut tree node identifi parent task delet 3 12 32 33 67 68 69 72 117 124 125 154 251 253 254 306 308 309 310 457 458 459 460 464 467 468
+2	delet task gantt project adjust task bound algorithm pass parent delet task paramet adjust task bound algorithm take care handl releas resourc associ delet task 3 8 12 13 28 31 32 33 56 57 58 65 70 71 72 124 125 137 140 141 154 161 163 221 251 253 254 306 311 417 451 452 453 466 467 468
+3	gui chang task name 3 22 43 47 358 380 386
+3	gui chang start end date task 3 4 5 6 43 47 168 169 174 176 199 200 205 359 360 370 386
+3	gui progress task 3 23 47 380
+18	start end date task chang start end date subtask chang accord 3 4 5 6 26 43 73 111 130 155 168 169 174 176 182 199 200 202 205 297 359 360 368 370
+4	add task subtask indent select task node gui chang subtask use manag task hierarchi updat relationship task 3 21 24 26 43 47 55 60 69 74 75 76 121 132 139 143 162 273 278 299 362 384 386 404 410 412 421 428 463 475 476 479 481
+4	manag task hierarchi move task node specif posit 3 55 69 75 77 139 143 404 410 412
+4	remov task subtask gantt tree dedent select task node gui subtask origin parent task use remov relationship select task origin parent add relationship select task new parent 2 3 24 25 26 32 47 60 68 69 72 74 76 78 79 108 109 121 124 132 135 139 142 144 148 162 164 281 282 286 287 289 290 291 293 294 298 300 301 308 384 389 393 431 462 463 465 467 469 470 471 472 473 474 475 476 477 478 479 480 481 483 486 487 488 489 490 491 492 493 494
+4	remov task subtask dedent select task node gui subtask origin parent task use task tree model remov relationship select task origin parent add relationship select task new parent 2 3 24 25 26 47 60 68 69 72 74 76 78 79 80 108 109 110 121 132 135 139 142 144 148 162 164 281 282 286 287 289 290 291 293 294 298 299 300 301 384 389 393 421 430 461 462 463 465 467 469 470 471 472 473 474 475 476 477 478 479 480 481 483 486 487 488 489 490 491 492 493 494
+5	mileston task durat time point occurr 3 11 29 63 136 302
+5	user creat mileston 1 29 45
+5	user interfac specifi specif task mileston 3 10 29 45 66 77 123 236
+5	mileston display visual differ regular task 3 29 81
+6	gui task properti interfac add remov human resourc assign use resourc assign collect 3 8 19 24 25 37 47 60 61 66 82 119 138 153 224 227 228 231 232 233 266 268 271 279 283 285 288 292 295 327 330 331 380 383 392 422 424 434 454 455 456 495 496 498
+6	human resourc contain name phone email holiday get properti use repres holiday multipl holiday 8 19 22 34 40 60 82 83 84 85 86 87 223 229 234 267 269 270 275 276 277 313 314 317 318 320 322 351 423 432 439 495 497 499 500 504 505 507 508 509 510 511 512 516 519 523 525 526 527
+6	holiday get start date finish date check special date holiday 4 5 30 34 86 88 89 168 171 173 177 179 180 185 186 188 189 190 193 195 196 197 198 303 304 305 312 318 321 514 515 522 528 529 530 531 532 533
+6	human resourc assign use repres relationship task human resourc get task human resourc 3 8 37 60 76 82 86 87 115 145 165 217 224 227 230 231 330 431 432 481 484 495 496 498 513 520 521 524
+6	collect resourc assign use manag relationship multipl human resourc singl task contain multipl human resourc assign collect add remov human resourc assign 3 8 24 25 37 40 55 60 61 76 82 83 128 146 166 217 224 227 228 231 232 279 283 285 288 292 295 328 329 330 331 333 334 350 352 353 408 411 415 428 431 438 440 441 442 443 446 447 482 484 485 495 496 498 502 503 506
+6	task use assign collect manag assign 3 37 55 60 61 126 135 160 329 331 335 406 424 429 435 443 445 448
+7	gui delet resourc project 8 12 33 47 252 382
+7	assign resourc task captur relationship 3 8 37 41 76 129 217 325 327 332
+7	resourc remov task resourc assign updat 3 8 21 25 37 115 126 217 224 287 288
+8	human resourc contain name phone email holiday get properti use repres holiday multipl holiday 8 19 22 34 40 60 82 83 84 85 86 87 223 229 234 267 269 270 275 276 277 313 314 317 318 320 322 351 423 432 439 495 497 499 500 504 505 507 508 509 510 511 512 516 519 523 525 526 527
+8	gui interfac edit properti human resourc 8 19 20 47 66 82 265 272 495
+8	holiday get start date finish date check special date holiday 4 5 30 34 86 88 89 168 171 173 177 179 180 185 186 188 189 190 193 195 196 197 198 303 304 305 312 318 321 514 515 522 528 529 530 531 532 533
+9	gui link task project 3 15 33 47 125 257 380
+9	fact link task anoth captur depend task 3 15 27 38 41 122 129 257 258 260 337
+9	 task link check conduct potenti collis chart 3 15 89 90 91 118 534
+9	start end date graph flexibl rigid purpos adjust fix potenti collis 4 5 6 65 90 91 168 169 174 200 534
+10	use repres depend task human resourc depend get task human resourc 3 8 38 60 82 86 87 115 145 165 225 230 337 425 432 495 513 520 521 524
+10	collect resourc assign use manag relationship multipl human resourc task contain multipl human resourc assign collect add remov human resourc assign 3 8 24 25 37 40 55 60 61 76 82 83 128 146 166 217 224 227 228 229 231 232 279 283 285 288 292 295 328 329 330 331 333 334 350 352 353 408 411 415 428 431 438 440 441 442 443 446 447 482 484 485 495 496 498 502 503 506
+10	task use assign collect manag assign 3 37 55 60 61 126 135 160 329 331 335 406 424 429 435 443 445 448
+10	human resourc multipl resourc assign assign resourc task get list 3 8 37 40 82 86 147 217 219 224 230 325 327 332 350 495
+10	gui task properti interfac add remov human resourc assign 3 8 19 24 25 37 47 66 82 119 138 153 224 266 268 271 279 283 285 288 292 295 380 383 392 454 455 456 495 496 498
+10	gui use resourc tree model display resourc tree resourc tree model build subtre base depend 8 38 47 60 68 80 81 92 219 382 422 430 461 535
+10	gui human resourc load distribut use load distribut captur hour person suppos work 7 8 16 17 41 42 47 60 82 93 94 212 213 216 262 354 355 356 357 382 495 536
+10	load distribut calcul distribut base task human resourc use task manag 3 8 55 60 82 92 93 94 115 133 145 165 217 227 421 428 433 495 536
+11	gui chang length task 3 43 47 64 358 367 372 386 450
+11	use gui user chang length task bar gui 3 43 45 46 47 60 64 132 358 367 372 376 377 378 379 386 387 394 426 427 437 450
+11	use gui user chang length task date picker control 3 5 43 45 47 60 64 112 358 367 372 376 377 378 386 387 394 426 427 437 450
+12	depend contain depend task depende task get depend task depende task depend contain constraint show constraint depend 3 38 50 83 86 95 96 110 127 146 147 151 337 339 344 345 349 501 513 518 537
+12	use repres constraint start date depende task earli end date depend task 3 4 5 6 38 60 87 95 96 113 168 176 181 200 337 432 537 538
+12	collect depend use manag depend contain depend creat delet get depend 1 12 38 55 60 61 83 86 336 339 341 342 344 349 407 425 428 444 501 518
+12	gui task properti interfac add remov depend use depend collect 3 19 24 25 38 47 60 61 66 119 138 153 266 268 271 279 280 339 342 343 380 383 392 425 429 436 454 455 456
+12	gui graphic area draw depend use task manag add depend 3 24 38 47 55 60 97 98 99 120 133 157 280 337 342 347 390 391 395 405 407 413 421 428 433 539 540 541 542 543 544 545 546 547
+12	task manag use depend collect manag depend 3 38 55 60 61 133 135 158 341 343 348 407 409 414 425 429 436 444 445 449
+12	recalcul task schedul algorithm use chang start end date base depend chang algorithm fulfil constraint modifi start end date task 3 4 5 6 38 43 60 71 92 96 141 168 169 174 176 181 199 200 205 340 359 360 370 535 538
+13	applic keep track task begin end time 3 6 11 44 100 101 102 113 131 156 201 373 374 375 548 549 550 551 552
+13	applic keep track subtask task 3 26 100 101 102 296 548 549 550 551 552
+13	everi time start end time subtask chang start end time parent task chang accord 3 4 6 11 26 43 72 73 103 130 169 170 175 201 202 207 241 242 243 244 246 248 249 297 359 360 368 370 467 553 554 555
+13	everi time start end time task chang start end time subtask chang well 3 4 6 11 26 43 103 111 130 155 169 170 175 199 201 202 207 241 242 243 244 246 248 249 297 359 360 370 553 554 555
+14	gui graphic area draw depend use task manag add depend 3 24 38 47 55 60 97 98 99 120 133 157 280 337 342 347 390 391 395 405 407 413 421 428 433 539 540 541 542 543 544 545 546 547
+14	task manag use depend collect manag depend 3 38 55 60 61 133 135 158 341 343 348 407 409 414 425 429 436 444 445 449
+14	depend collect check new depend loop time depend creat return except loop 1 2 11 38 61 89 245 336 343
+15	gui display critic path chang affect critic path updat 21 43 47 51 52 81 402
+15	system evalu critic path project 33 51 52 402
+16	human resourc contain vari holiday chang get holiday multipl holiday 8 34 40 43 82 83 86 229 314 317 318 320 351 495 497 499 517
+16	repres holiday holiday begin date end date holiday check date holiday get durat holiday 5 6 34 44 63 86 87 89 177 178 180 186 189 192 200 314 318 373 517 525 531
+16	human resourc chang avail person base holiday 7 8 34 43 53 82 92 214 226 361 366 371 403 495
+17	gui assign task person 3 7 37 47 114 325 326 380 385
+17	gui assign person task 3 7 37 47 209 325 326 381 385
+17	gui show util person 7 47 50 54 388 400 401
+17	gui show person underutil overbook 7 47 50 381 388 400

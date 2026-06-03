@@ -1,0 +1,366 @@
+1	UC1
+2	UC10
+3	UC11
+4	UC12
+5	UC13
+6	UC14
+7	UC15
+8	UC16
+9	UC17
+10	UC18
+11	UC19
+12	UC2
+13	UC20
+14	UC21
+15	UC22
+16	UC23
+17	UC24
+18	UC25
+19	UC26
+20	UC27
+21	UC28
+22	UC29
+23	UC3
+24	UC30
+25	UC31
+26	UC32
+27	UC33
+28	UC34
+29	UC35
+30	UC36
+31	UC37
+32	UC38
+33	UC39
+34	UC4
+35	UC40
+36	UC41
+37	UC42
+38	UC43
+39	UC44
+40	UC45
+41	UC46
+42	UC47
+43	UC48
+44	UC49
+45	UC5
+46	UC50
+47	UC51
+48	UC52
+49	UC53
+50	UC54
+51	UC55
+52	UC56
+53	UC57
+54	UC58
+55	UC6
+56	UC7
+57	UC8
+58	UC9
+9	Banner
+11	Banner
+13	Banner
+32	BannerDialog
+33	BannerDialog
+9	BannerNode 1
+13	BannerNode 1
+32	BannerNode 1
+33	BannerNode 1
+9	BeanBanner 2
+10	BeanBanner 2
+11	BeanBanner 2
+13	BeanBanner 2
+32	BeanBanner 2
+33	BeanBanner 2
+35	BeanBanner 2
+12	BeanBeneCulturale 3
+23	BeanBeneCulturale 3
+34	BeanBeneCulturale 3
+45	BeanBeneCulturale 3
+40	BeanBeneCulturale 3
+54	BeanBeneCulturale 3
+56	BeanConvenzione
+3	BeanConvenzione
+39	BeanConvenzione
+36	BeanMenu
+37	BeanMenu
+14	BeanNews
+15	BeanNews
+16	BeanNews
+29	BeanOperatorePuntoDiRistoro
+36	BeanPiatto
+37	BeanPiatto
+41	BeanPreferenzaDiRicerca
+43	BeanPreferenzeGeneriche
+47	BeanPreferenzeGeneriche
+48	BeanPreferenzeGeneriche
+57	BeanPuntoDiRistoro 4
+58	BeanPuntoDiRistoro 4
+2	BeanPuntoDiRistoro 4
+38	BeanPuntoDiRistoro 4
+40	BeanPuntoDiRistoro 4
+54	BeanPuntoDiRistoro 4
+21	BeanTag
+24	BeanTag
+4	BeanTurista 5
+5	BeanTurista 5
+6	BeanTurista 5
+7	BeanTurista 5
+8	BeanTurista 5
+29	BeanTurista 5
+42	BeanTurista 5
+46	BeanVisitaBC
+51	BeanVisitaBC
+19	BeanVisitaPR
+50	BeanVisitaPR
+51	BeanVisitaPR
+1	BeniCulturali 6
+12	BeniCulturali 6
+23	BeniCulturali 6
+34	BeniCulturali 6
+45	BeniCulturali 6
+12	ControlloBeniCulturali
+23	ControlloBeniCulturali
+57	ControlloDati 7
+7	ControlloDati 7
+9	ControlloDati 7
+13	ControlloDati 7
+14	ControlloDati 7
+16	ControlloDati 7
+27	ControlloDati 7
+29	ControlloDati 7
+30	ControlloDati 7
+32	ControlloDati 7
+33	ControlloDati 7
+38	ControlloDati 7
+39	ControlloDati 7
+46	ControlloDati 7
+47	ControlloDati 7
+49	ControlloDati 7
+50	ControlloDati 7
+51	ControlloDati 7
+9	ControlloDatiAdvertisement 8
+11	ControlloDatiAdvertisement 8
+13	ControlloDatiAdvertisement 8
+14	ControlloDatiAdvertisement 8
+15	ControlloDatiAdvertisement 8
+16	ControlloDatiAdvertisement 8
+32	ControlloDatiAdvertisement 8
+33	ControlloDatiAdvertisement 8
+35	ControlloDatiAdvertisement 8
+46	ControlloVisiteBeniCulturali
+49	ControlloVisiteBeniCulturali
+50	ControlloVisiteBeniCulturali
+9	CostantiGlobali
+11	CostantiGlobali
+13	CostantiGlobali
+9	DBBanner 9
+10	DBBanner 9
+11	DBBanner 9
+13	DBBanner 9
+1	DBBeneCulturale 10
+12	DBBeneCulturale 10
+23	DBBeneCulturale 10
+34	DBBeneCulturale 10
+36	DBMenu
+37	DBMenu
+25	DBOperatoreAgenzia
+26	DBOperatoreAgenzia
+36	DBPiatto
+37	DBPiatto
+41	DBPreferenzeDiRicerca
+41	DBPreferenzeGeneriche
+43	DBPreferenzeGeneriche
+55	DBPuntoDiRistoro 11
+57	DBPuntoDiRistoro 11
+58	DBPuntoDiRistoro 11
+2	DBPuntoDiRistoro 11
+24	DBTag
+5	DBTurista 12
+27	DBTurista 12
+42	DBTurista 12
+48	DBTurista 12
+50	DBVisitaBC
+46	DBVisitaPR
+49	DBVisitaPR
+50	DBVisitaPR
+17	FeedBackTableModel
+19	FeedBackTableModel
+9	GestioneAdvertisement 13
+11	GestioneAdvertisement 13
+13	GestioneAdvertisement 13
+32	GestioneAdvertisement 13
+33	GestioneAdvertisement 13
+35	GestioneAdvertisement 13
+9	GestioneAdvertisementAgenzia 14
+11	GestioneAdvertisementAgenzia 14
+13	GestioneAdvertisementAgenzia 14
+14	GestioneAdvertisementAgenzia 14
+15	GestioneAdvertisementAgenzia 14
+16	GestioneAdvertisementAgenzia 14
+32	GestioneAdvertisementPuntoDiRistoro
+33	GestioneAdvertisementPuntoDiRistoro
+35	GestioneAdvertisementPuntoDiRistoro
+1	GestioneBeniCulturaliAgenzia 15
+12	GestioneBeniCulturaliAgenzia 15
+23	GestioneBeniCulturaliAgenzia 15
+34	GestioneBeniCulturaliAgenzia 15
+18	GestioneBeniCulturaliAgenzia 15
+45	GestioneBeniCulturaliComune 16
+17	GestioneBeniCulturaliComune 16
+28	GestioneBeniCulturaliComune 16
+44	GestioneBeniCulturaliComune 16
+55	GestionePuntiDiRistoroAgenzia 17
+56	GestionePuntiDiRistoroAgenzia 17
+57	GestionePuntiDiRistoroAgenzia 17
+58	GestionePuntiDiRistoroAgenzia 17
+2	GestionePuntiDiRistoroAgenzia 17
+17	GestionePuntiDiRistoroAgenzia 17
+2	GestionePuntiDiRistoroComune 18
+17	GestionePuntiDiRistoroComune 18
+18	GestionePuntiDiRistoroComune 18
+28	GestionePuntiDiRistoroComune 18
+38	GestionePuntiDiRistoroComune 18
+40	GestionePuntiDiRistoroComune 18
+44	GestionePuntiDiRistoroComune 18
+21	GestioneTagOperatoreAgenzia
+22	GestioneTagOperatoreAgenzia
+24	GestioneTagOperatoreAgenzia
+27	GestioneTuristaClient 19
+42	GestioneTuristaClient 19
+43	GestioneTuristaClient 19
+44	GestioneTuristaClient 19
+4	GestioneTuristaComune 20
+7	GestioneTuristaComune 20
+41	GestioneTuristaComune 20
+42	GestioneTuristaComune 20
+47	GestioneTuristaComune 20
+48	GestioneTuristaComune 20
+6	GestioneTuristiAgenzia 21
+7	GestioneTuristiAgenzia 21
+8	GestioneTuristiAgenzia 21
+17	GestioneTuristiAgenzia 21
+29	IAutenticazione
+30	IAutenticazione
+9	IDBBanner 22
+10	IDBBanner 22
+13	IDBBanner 22
+32	IDBBanner 22
+33	IDBBanner 22
+35	IDBBanner 22
+1	IDBBeneCulturale
+56	IDBConvenzione
+3	IDBConvenzione
+39	IDBConvenzione
+36	IDBMenu
+37	IDBMenu
+14	IDBNews
+15	IDBNews
+16	IDBNews
+25	IDBOperatoreAgenzia
+36	IDBPiatto
+37	IDBPiatto
+41	IDBPreferenzeDiRicerca
+41	IDBPreferenzeGeneriche 23
+43	IDBPreferenzeGeneriche 23
+47	IDBPreferenzeGeneriche 23
+48	IDBPreferenzeGeneriche 23
+2	IDBPuntoDiRistoro
+38	IDBPuntoDiRistoro
+21	IDBTag
+24	IDBTag
+5	IDBTurista 24
+6	IDBTurista 24
+7	IDBTurista 24
+8	IDBTurista 24
+27	IDBTurista 24
+42	IDBTurista 24
+48	IDBTurista 24
+46	IDBVisitaBC
+49	IDBVisitaBC
+50	IDBVisitaBC
+46	IDBVisitaPR
+49	IDBVisitaPR
+50	IDBVisitaPR
+9	IGestioneAdvertisement 25
+10	IGestioneAdvertisement 25
+11	IGestioneAdvertisement 25
+13	IGestioneAdvertisement 25
+32	IGestioneAdvertisement 25
+33	IGestioneAdvertisement 25
+35	IGestioneAdvertisement 25
+9	IGestioneAdvertisementAgenzia 26
+11	IGestioneAdvertisementAgenzia 26
+13	IGestioneAdvertisementAgenzia 26
+14	IGestioneAdvertisementAgenzia 26
+15	IGestioneAdvertisementAgenzia 26
+16	IGestioneAdvertisementAgenzia 26
+32	IGestioneAdvertisementPuntoDiRistoro
+33	IGestioneAdvertisementPuntoDiRistoro
+35	IGestioneAdvertisementPuntoDiRistoro
+12	IGestioneBeniCulturaliAgenzia 27
+23	IGestioneBeniCulturaliAgenzia 27
+34	IGestioneBeniCulturaliAgenzia 27
+17	IGestioneBeniCulturaliAgenzia 27
+45	IGestioneBeniCulturaliComune 28
+17	IGestioneBeniCulturaliComune 28
+18	IGestioneBeniCulturaliComune 28
+28	IGestioneBeniCulturaliComune 28
+44	IGestioneBeniCulturaliComune 28
+55	IGestionePuntiDiRistoroAgenzia 29
+56	IGestionePuntiDiRistoroAgenzia 29
+57	IGestionePuntiDiRistoroAgenzia 29
+58	IGestionePuntiDiRistoroAgenzia 29
+2	IGestionePuntiDiRistoroAgenzia 29
+17	IGestionePuntiDiRistoroAgenzia 29
+2	IGestionePuntiDiRistoroComune 30
+17	IGestionePuntiDiRistoroComune 30
+28	IGestionePuntiDiRistoroComune 30
+38	IGestionePuntiDiRistoroComune 30
+40	IGestionePuntiDiRistoroComune 30
+44	IGestionePuntiDiRistoroComune 30
+21	IGestioneTagOperatoreAgenzia
+27	IGestioneTuristaClient 31
+42	IGestioneTuristaClient 31
+43	IGestioneTuristaClient 31
+44	IGestioneTuristaClient 31
+47	IGestioneTuristaClient 31
+48	IGestioneTuristaClient 31
+5	IGestioneTuristiAgenzia 32
+6	IGestioneTuristiAgenzia 32
+7	IGestioneTuristiAgenzia 32
+8	IGestioneTuristiAgenzia 32
+17	IGestioneTuristiAgenzia 32
+34	IRicerca 33
+58	IRicerca 33
+20	IRicerca 33
+28	IRicerca 33
+52	IRicerca 33
+53	IRicerca 33
+10	MessaggiErrore
+14	News
+16	News
+25	OperatoreAgenzia
+26	OperatoreAgenzia
+38	PRNode
+38	PuntiDiRistoro
+52	Punto3DRenderer
+34	Ricerca
+58	Ricerca
+52	Ricerca
+34	RicercaAvanzata
+58	RicercaAvanzata
+6	RicercaAvanzata
+34	RicercaStandard
+58	RicercaStandard
+52	RicercaStandard
+54	SchedaBC
+54	SchedaPR
+27	SchedaTurista
+42	SchedaTurista
+46	SitoTableModel
+49	SitoTableModel
+50	SitoTableModel
+21	TAGTableModel
+4	Turisti
+5	Turisti
+4	TuristiTableModel

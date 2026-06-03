@@ -1,0 +1,86 @@
+1	creat new task start date end date task activ person resourc expect complet specifi time frame 1 2 3 4 5 6 7 25 26 30 31 32 33 34 35
+2	delet task delet exist task associ inform link task knowledg resourc suppos work 1 6 8 24 26
+3	maintain task properti edit updat task properti start end date name progress complet 1 2 3 4 9 25 30 31 32 35
+4	add remov task subtask task subtask anoth task subtask task 1 10 11 12 24 38
+5	handl mileston mileston special task task timefram specifi time complet task mileston event releas date softwar event timefram 1 3 7 24
+6	creat resourc person gantt project support person resourc person name holiday vacat day person assign work task 1 5 6 13 14 15
+7	delet resourc person delet person associ inform depend task person suppos work 1 5 6 16 39
+8	maintain resourc properti resourc rang properti name holiday 6 9 14
+9	add remov task link task link anoth indic sequenc link task task task start task complet start date task end date task 1 2 3 4 8 10 11 24 25 29 30 31 33 34 35 38
+10	add remov resourc task depend depend task resourc indic resourc suppos complet task task work multipl person person work multipl task depend annot captur mani hour person suppos work task daili basi 1 5 6 10 11 16 24 26 27 36 38 39
+11	chang task begin end time manual user chang chang start end date edit properti bar gui 1 2 3 4 7 9 17 18 25 30 31 32 35 40 41 42
+12	chang task begin end time automat depend chang start end date chang automat link among task chang 1 2 3 4 7 8 16 17 25 30 31 32 35 40 41 42
+13	chang task begin end time automat depend chang start end date chang automat subtask chang 1 2 3 4 7 12 16 17 25 30 31 32 35 40 41 42
+14	prevent circular depend link among task circular task depend task task alreadi depend task 1 8 16 24 27 39
+15	show critic path critic path indic task project delay delay 1 13
+16	add remov holiday vacat day holiday vacat day properti person resourc chang inform chang avail person certain day 5 6 9 10 11 14 17 38
+17	show resourc util underus overus person task assign person indic person receiv task handl person hour task task exceed hour day avail person due holiday vacat day indic person work hour day 1 5 6 14 15 24
+1	creat new task task manag pass constructor task manag turn take care resourc alloc use resourc assign collect 1 6 15 19 20 21 24 37
+1	task start specifi start date task take gantt calendar 1 2 3 29 30 33
+1	task end specifi start date task take gantt calendar 1 2 3 4 25 29 30 33 35
+1	task durat specifi durat task take task length 1 24
+2	delet task calendar gantt project delet task adjust alloc resourc link task take place interfac follow mut tree node gantt tree node task node adjust task bound algorithm 1 6 8 13 24 26 36
+2	delet task gantt project gantt tree node mut tree node identifi parent task delet 1 13
+2	delet task gantt project adjust task bound algorithm pass parent delet task paramet adjust task bound algorithm take care handl releas resourc associ delet task 1 6 13 24 36
+3	gui chang task name 1 17 18 43
+3	gui chang start end date task 1 2 3 4 17 18 29 30 31 32 33 34 35 40 41 42
+3	gui progress task 1 18 43
+18	start end date task chang start end date subtask chang accord 1 2 3 4 12 17 25 29 30 31 32 33 34 35 40 41 42
+4	add task subtask indent select task node gui chang subtask use manag task hierarchi updat relationship task 1 10 12 17 18 19 20 44
+4	manag task hierarchi move task node specif posit 1 19 24
+4	remov task subtask gantt tree dedent select task node gui subtask origin parent task use remov relationship select task origin parent add relationship select task new parent 1 10 11 12 18 20 28
+4	remov task subtask dedent select task node gui subtask origin parent task use task tree model remov relationship select task origin parent add relationship select task new parent 1 10 11 12 18 20 24 28
+5	mileston task durat time point occurr 1 7
+5	user creat mileston
+5	user interfac specifi specif task mileston 1
+5	mileston display visual differ regular task 1
+6	gui task properti interfac add remov human resourc assign use resourc assign collect 1 6 9 10 11 15 18 20 21 22 37 38 43 45
+6	human resourc contain name phone email holiday get properti use repres holiday multipl holiday 6 9 14 20 22 23 45
+6	holiday get start date finish date check special date holiday 2 3 14 23 30
+6	human resourc assign use repres relationship task human resourc get task human resourc 1 6 15 20 22 23 26 36 37 45
+6	collect resourc assign use manag relationship multipl human resourc singl task contain multipl human resourc assign collect add remov human resourc assign 1 6 10 11 15 19 20 21 22 36 37 38 44 45
+6	task use assign collect manag assign 1 15 19 20 21 28 44
+7	gui delet resourc project 6 13 18
+7	assign resourc task captur relationship 1 6 15 36
+7	resourc remov task resourc assign updat 1 6 11 15 26 36 37
+8	human resourc contain name phone email holiday get properti use repres holiday multipl holiday 6 9 14 20 22 23 45
+8	gui interfac edit properti human resourc 6 9 18 22 45
+8	holiday get start date finish date check special date holiday 2 3 14 23 30
+9	gui link task project 1 8 13 18 43
+9	fact link task anoth captur depend task 1 8 16 27 39
+9	 task link check conduct potenti collis chart 1 8
+9	start end date graph flexibl rigid purpos adjust fix potenti collis 2 3 4 30 31 32 35
+10	use repres depend task human resourc depend get task human resourc 1 6 16 20 22 23 26 27 36 39 45
+10	collect resourc assign use manag relationship multipl human resourc task contain multipl human resourc assign collect add remov human resourc assign 1 6 10 11 15 19 20 21 22 36 37 38 44 45
+10	task use assign collect manag assign 1 15 19 20 21 28 44
+10	human resourc multipl resourc assign assign resourc task get list 1 6 15 22 23 36 37 45
+10	gui task properti interfac add remov human resourc assign 1 6 9 10 11 15 18 22 37 38 43 45
+10	gui use resourc tree model display resourc tree resourc tree model build subtre base depend 6 16 18 20
+10	gui human resourc load distribut use load distribut captur hour person suppos work 5 6 18 20 22 45
+10	load distribut calcul distribut base task human resourc use task manag 1 6 19 20 22 26 28 36 44 45
+11	gui chang length task 1 17 18 43
+11	use gui user chang length task bar gui 1 17 18 20
+11	use gui user chang length task date picker control 1 3 17 18 20
+12	depend contain depend task depende task get depend task depende task depend contain constraint show constraint depend 1 16 23 24 27 39
+12	use repres constraint start date depende task earli end date depend task 1 2 3 4 16 20 25 29 30 33 34 35 39
+12	collect depend use manag depend contain depend creat delet get depend 16 19 20 21 23 44
+12	gui task properti interfac add remov depend use depend collect 1 9 10 11 16 18 20 21 38 43
+12	gui graphic area draw depend use task manag add depend 1 10 16 18 19 20 27 39 44
+12	task manag use depend collect manag depend 1 16 19 20 21 27 28 44
+12	recalcul task schedul algorithm use chang start end date base depend chang algorithm fulfil constraint modifi start end date task 1 2 3 4 16 17 20 28 29 30 31 32 33 34 35 40 41 42
+13	applic keep track task begin end time 1 4 7 25
+13	applic keep track subtask task 1 12
+13	everi time start end time subtask chang start end time parent task chang accord 1 2 4 7 12 17 31 34 40 41 42
+13	everi time start end time task chang start end time subtask chang well 1 2 4 7 12 17 25 29 31 34 40 41 42
+14	gui graphic area draw depend use task manag add depend 1 10 16 18 19 20 27 39 44
+14	task manag use depend collect manag depend 1 16 19 20 21 27 28 44
+14	depend collect check new depend loop time depend creat return except loop 7 16 21
+15	gui display critic path chang affect critic path updat 17 18
+15	system evalu critic path project 13
+16	human resourc contain vari holiday chang get holiday multipl holiday 6 14 17 22 23 45
+16	repres holiday holiday begin date end date holiday check date holiday get durat holiday 3 4 14 23 35
+16	human resourc chang avail person base holiday 5 6 14 17 22 45
+17	gui assign task person 1 5 15 18 43
+17	gui assign person task 1 5 15 18 43
+17	gui show util person 5 18
+17	gui show person underutil overbook 5 18

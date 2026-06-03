@@ -1,0 +1,703 @@
+1	1674	improv access onlin clinic inform result
+2	1688	integr compon patient record comprehens intellig clinic inform access report
+3	1689	multipl integr inform includ cut past compon boilerpl capabl templat decreas amount duplic entri data
+4	1690	easi improv user interfac reflect industri standard principl usabl design
+5	1691	communic protocol transfer messag packag
+6	1692	set busi rule document type user class control access document report verif sign
+7	1693	support ambulatori care date captur project captur encount data workload credit captur clinic relev data remind report
+8	1694	progress note templat
+9	1695	creation person templat fit specif individu practic
+10	1696	includ clinic remind relev inform provid point care improv patient care
+11	1697	includ graph featur user view lab test result vital sign graph
+12	1675	mean view patient demograph allergi advers reaction post caution warn allergi advanc direct clinic remind current medic problem appoint
+13	1698	includ report construct featur site individu run relat patient data includ health summari vital cumul nutrit assess daili order summari order summari date rang report
+14	1699	support access secur control
+15	1700	support audit capabl
+16	1701	support requir codifi data includ diagnosi data code
+17	1702	capabl captur store risk social medic factor includ limit tobacco histori includ number year pack day ppd alcohol histori drug histori occup environ marit status occup religi prefer ethnic healthcar surrog alert repres alert
+18	1703	document discharg summari hospit data procedur inform
+19	1704	captur histori receiv immun
+20	1705	includ capabl order laboratori test review result
+21	1706	medic order fill local stock medic provid full audit medic order medic profil
+22	1707	pediatr function includ pediatr progress note templat base indian health servic ih progress note templat american academi pediatr bright futur templat
+23	1708	progress note templat base ih progress note templat
+24	1676	improv effici enter order
+25	1677	user quick click specif order
+26	1678	option user quick set order frequent order
+27	1679	order user sign
+28	1680	capabl discharg transfer order
+29	1709	regist patient type
+30	1710	capabl captur store risk social medic factor patient
+31	1711	physician offic social secur number medic record number identifi patient
+32	1712	support requir codifi data qualiti improv measur
+33	1713	trigger registr remind patient meet elig requir program
+34	1714	includ standard laboratori medic order file
+35	1715	includ print prescript signatur fax prescript local pharmaci electron signatur
+36	1716	platform build interfac extern lab servic enabl autom order entri result report
+37	1717	open sourc integr platform build interfac manag system
+38	1718	requir handwritten signatur outpati medic order schedul schedul control substanc due dea polici
+39	1719	pilot program smart card digit sign medic order
+40	1720	requir smart card reader smart card pin digit sign order
+41	1721	requir order document progress note report health summari electron signatur
+42	1722	releas order servic activ sign requir signatur
+43	1723	requir signatur order order design sign chart generic order requir signatur
+44	1681	complet order set predefin person
+45	1724	implement user class hierarchi identifi role user fulfil hospit
+46	1725	tool creat busi rule appli document member group
+47	1734	automat consid member user class member superclass class
+48	1735	automat includ membership user class member subclass class
+49	1736	design kernel person class file accommod hcfa nation provid taxonomi
+50	1726	method identifi author sign order
+51	1727	defin popul retriev inform user class
+52	1728	user class defin narrowli specif servic
+53	1729	user class vista replac complement secur key
+54	1730	infinit hierarchi subclass creat user hierarchi class structur
+55	1731	document type inherit author high level class assign role
+56	1732	impos limit depth specif user class hierarchi site choos develop
+57	1733	concurr membership user class
+58	1737	tiu includ track discharg summari progress note
+59	1738	tiu boilerpl cut past capabl
+60	1739	vista applic access user class file determin role employe
+61	1740	requir provid locat date time encount data enter visit telephon call patient
+62	1741	requir servic connect provid locat date diagnosi procedur visit inform enter enount form receiv workload credit
+63	1742	timeout period inact
+64	1743	user user continu time
+65	1744	requir entri access code verifi code gain access
+66	1745	store name user view remot data remot site databas
+67	1746	audit sensit record enabl site follow record access remot locat
+68	1747	limit user site access remot retriev data
+69	1748	user hold key view clinic user full access privileg problem list option
+70	1749	view user hold orema key cleric user verifi remov restor view remov option
+71	1750	enforc access level problem enter encount form problem enter encount form cleric personnel leav unverifi
+72	1751	requir uniqu match medic dosag rout schedul field inpati medic cpr item list requir medic schedul field item list inpati medic dosag rout entri rout medic rout file
+73	1682	order check
+74	1683	background check duplic order interact criterion user choos
+75	1752	user enter time format
+76	1753	requir time enter time clock
+77	1754	requir user review sign chang user enter order document unsign
+78	1755	highlight blue place entri field patient user type charact uniqu identifi list
+79	1756	wait user explicit select item mous keyboard user enter charact uniqu identifi item
+80	1757	display box list match cpr find patient digit social secur number
+81	1758	user group patient list provid team specialti clinic ward
+82	1759	set charact includ uppercas lowercas latin alphabet charact number special charact
+83	1760	display messag indic patient pay medic servic evalu
+84	1761	display messag patient data legaci site consolid display user access
+85	1762	record sensit view author user
+86	1763	display messag tell user select patient deceas
+87	1764	display messag match match find user partial enter patient digit social secur number
+88	1765	creation patient list team list simplifi task review patient chart order sign order note list base ward clinic team group
+89	1766	patient list person quick locat patient patient list
+90	1767	clinician creat patient list sign cosign
+91	1768	ensur team member receiv inform patient patient list tie notif team
+92	1769	notif renew user decid alert user view
+93	1778	sort notif base column head urgenc valu high moder low cpr paramet orb urgenc tiu alert moder urgenc alert paramet urgenc low
+94	1779	sort notif base column head alert alert trigger new oldest old new
+95	1780	sort notif base column head messag alert messag text alphabet revers alphabet
+96	1781	sort notif base column head forward sort alert alphabet time forward person
+97	1782	store column user sort user exit patient sort column patient screen display
+98	1770	user foward notif site
+99	1771	user disabl unwant notif desir
+100	1772	mandatori notif disabl
+101	1773	retain notif predetermin amount time day destin mailman surrog supervisor
+102	1774	display notif user patient notif forward
+103	1775	sort notif base column head info inform alert preced
+104	1776	sort notif base column head patient alphabet revers alphabet
+105	1777	sort notif base column head locat patient locat alphabet revers alphabet
+106	1684	integr order progress note result procedur diagnosi problem list
+107	1783	updat diagnost procedur code bill purpos code applic time servic provid
+108	1784	check icd cpt code valid date code enter code set implement cac irm personnel choos run option
+109	1785	problem inact code symbol status column
+110	1786	abort user login tab assign user person file restrict patient select prompt
+111	1787	cac respons grant access cpr gui site assign access time user add restrict access need exist user
+112	1788	requir user ace clinic coorind menu list manag interfac assign cpr tab access
+113	1789	requir oeer list defin select patient order grant restrict access cpr gui
+114	1685	mimic tradit order entri process accommod establish clinic practic
+115	1686	design follow hospit work flow pattern local site individu custom make fit specif
+116	1687	order check extend expert support capabl enhanc order entri process
+12	45	area result multipl patient display filter sort result patient
+106	46	record author date time note final note
+6	47	author user updat directori
+45	47	author user updat directori
+50	47	author user updat directori
+30	48	associ store link key identifi inform id medic record number patient record
+31	48	associ store link key identifi inform id medic record number patient record
+53	48	associ store link key identifi inform id medic record number patient record
+17	50	capabl document current past tobacco quantit fashion
+17	51	capabl document tobacco cessat counsel provid includ date stamp
+50	52	capabl indic user vital sign measur fall preset normal rang set author user
+30	53	capabl record comment patient patient repres accuraci verac inform patient record henceforth patient annot
+30	54	capabl time order medic administr oppos prescrib alert user base result laboratori test patient increas risk advers effect medic
+31	55	creat singl patient record patient
+41	56	display patient electron sign consent form digit signatur standard electron sign consent form maintain patient medic record
+31	58	ensur secur electron messag patient
+16	59	list financi administr code
+13	60	view activ order individu patient
+115	62	access test procedur instruct custom physician health organ instruct filler order instruct resid provid link extern sourc
+115	63	access test procedur instruct custom physician health organ instruct patient instruct resid provid link extern sourc
+115	65	access test procedur instruct custom physician health organ instruct resid provid link extern sourc
+7	66	assist select cpt evalu manag bill code base codifi clinic inform encount
+16	66	assist select cpt evalu manag bill code base codifi clinic inform encount
+83	66	assist select cpt evalu manag bill code base codifi clinic inform encount
+35	67	electron communic prescrib pharmaci intend recipi medic order
+61	68	filter display encount base encount characterist includ date servic encount provid diagnosi
+32	70	capac retain record data product data base archiv minimum requir law
+16	71	includ standard medic code medic list medic medic databas
+31	72	field identifi patient exempt report function
+32	77	administr function allow administr set rule data retent autom archiv data retriev minimum requir law
+74	78	interact alert time enter problem
+74	79	interact alert time medic order
+1	80	protect maintain integr clinic data concurr access
+3	81	templat input data structur format part clinic document
+25	84	user select order medic exit process creat order point prior complet user access order subsequ review complet
+1	85	user result present acknowledg result
+30	90	accept store patient record display clinic result receiv interfac extern sourc
+36	90	accept store patient record display clinic result receiv interfac extern sourc
+30	91	accept store patient record display medic detail extern sourc
+60	92	access report ehr applic
+10	93	add remind follow test base medic prescrib
+35	96	user configur prescript incorpor fix text user specif custom print output prescript
+18	97	associ diagnosi prescript
+7	98	associ individu encount diagnosi
+16	100	associ order medic note codifi problem
+15	102	audit user instanc patient chart print
+10	103	automat add remind follow test base medic prescrib
+16	113	captur store discret data symptom sign clinic histori clinic encount associ data code standard nomenclatur
+30	114	captur store extern document
+16	115	captur store list medic agent patient allerg advers reaction standard cod form
+30	121	captur patient histori presenc absenc condit specif absenc person famili histori specif diagnosi procedur health risk behavior
+16	122	captur patient histori standard cod form
+30	128	captur store display manag patient histori
+74	129	check interact medic order administr oppos prescript alert user time order potenti interact exist
+74	131	check potenti interact current medic newli enter allergi
+74	132	check potenti interact medic order administr oppos prescript current medic alert user time order potenti interact exist
+38	137	cosign note record date time signatur
+41	137	cosign note record date time signatur
+45	138	creat assign task user user role
+55	138	creat assign task user user role
+2	142	creat hardcopi electron report summari inform procedur medic lab immun allergi vital sign
+11	142	creat hardcopi electron report summari inform procedur medic lab immun allergi vital sign
+18	142	creat hardcopi electron report summari inform procedur medic lab immun allergi vital sign
+41	142	creat hardcopi electron report summari inform procedur medic lab immun allergi vital sign
+35	144	creat prescript medic order suffici inform correct fill dispens pharmaci
+115	148	creat care plan protocol guidelin document
+44	149	custom clinic templat
+115	149	custom clinic templat
+3	149	custom clinic templat
+8	149	custom clinic templat
+9	149	custom clinic templat
+12	152	display schedul patient appoint popul data entri extern applic interoper
+3	152	display schedul patient appoint popul data entri extern applic interoper
+46	156	display ccd document subset hitsp specif allergi condit content inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+19	157	display ccd document subset hitsp specif medic immun histori inform file intact document ehr
+19	158	display ccd document subset hitsp specif medic immun histori inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+46	158	display ccd document subset hitsp specif medic immun histori inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+46	160	display ccd document subset hitsp specif registr summari inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+109	162	display inact resolv problem
+12	164	display inform inactiv remov allergi advers reaction list
+3	165	display medic elig obtain patient insur carrier popul data entri extern applic interoper
+36	165	display medic elig obtain patient insur carrier popul data entri extern applic interoper
+20	167	display current histor test result textual data
+11	168	display numer result flow sheet graphic form order compar result display valu graph time
+12	170	display remind diseas manag prevent well servic patient record
+10	170	display remind diseas manag prevent well servic patient record
+35	171	display problem diagnosi indic print prescript
+20	172	display user creat instruct prompt order diagnost test procedur
+7	175	document patient encount
+61	175	document patient encount
+7	176	document encount mean direct keyboard entri text structur data entri util templat form pick list macro substitut dictat subsequ transcript voic text manual voic recognit
+61	181	document communic patient record
+51	189	export structur data remov identifi list hipaa definit limit dataset export hardcopi electron output leav actual phi data unmodifi origin record
+54	189	export structur data remov identifi list hipaa definit limit dataset export hardcopi electron output leav actual phi data unmodifi origin record
+20	190	filter sort result type test test date
+13	191	filter search order note diagnosi patient record
+106	193	final note chang status note progress complet subsequ record
+58	193	final note chang status note progress complet subsequ record
+53	194	forward result user
+5	195	generat cda document consist messag lab document
+74	196	generat report item overridden report includ date provid patient interact reason overrid
+19	199	generat format ccd document narrat section structur entri discret field hitsp specif medic immun histori modul subset valu structur entri industri standard rxnorm
+19	200	generat format ccd document narrat section structur entri discret field hitsp specif medic immun histori modul subset structur entri set adopt rxnorm
+3	201	generat format ccd document narrat section structur entri discret field hitsp specif registr inform modul subset valu structur entri industri standard rxnorm
+3	202	generat format ccd document narrat section structur entri discret field hitsp specif registr inform modul subset structur entri set adopt rxnorm
+13	204	generat hardcopi electron output part individu patient medic record
+2	205	generat report consist part individu patient medic record patient summari
+13	205	generat report consist part individu patient medic record patient summari
+31	205	generat report consist part individu patient medic record patient summari
+36	206	generat report clinic administr data intern extern report tool
+13	207	generat report multipl patient diabet roster
+45	210	identifi user access individu chart time period includ date time access
+6	212	identifi inform confidenti make access appropri author user
+50	212	identifi inform confidenti make access appropri author user
+51	212	identifi inform confidenti make access appropri author user
+35	216	identifi pharmaci receiv prescript electron
+41	219	identifi ident cosign author note record date time origin author ident signatur
+55	219	identifi ident cosign author note record date time origin author ident signatur
+55	224	index retriev scan document base document type date origin document
+115	229	individu alert address patient specif clinic situat
+9	229	individu alert address patient specif clinic situat
+15	232	log outgo inform exchang audit form
+16	233	maintain code list problem
+31	235	maintain directori identifi requir licens clinician support practic medicin includ minimum state medic licens dea npi upin number
+31	237	maintain make histor inform demograph data includ prior name address phone number email address
+34	239	maintain medic order date
+31	243	merg patient inform patient record singl patient record
+115	246	modifi standard care plan protocol guidelin document obtain sourc
+10	249	notifi provid patient due overdu diseas manag prevent well servic
+30	250	notifi relev provid order copi result receiv
+20	251	order diagnost test includ lab imag studi
+20	252	order radiolog test
+45	255	present list task user user role
+54	255	present list task user user role
+55	255	present list task user user role
+6	256	prevent user access design patient chart
+35	257	print electron fax prescript
+35	262	receiv display inform receiv electron prescript elig check
+1	263	receiv store general laboratori result includ differenti preliminari result final result process correct result
+20	263	receiv store general laboratori result includ differenti preliminari result final result process correct result
+16	264	receiv store microbiolog laboratori result organ cod
+20	264	receiv store microbiolog laboratori result organ cod
+20	265	receiv store microbiolog laboratori result organ record
+16	266	receiv store microbiolog laboratori result sensit test cod loinc
+20	266	receiv store microbiolog laboratori result sensit test cod loinc
+37	271	receiv patient registr data intern practic manag
+30	275	receiv store patient record display discret lab result receiv electron interfac
+36	275	receiv store patient record display discret lab result receiv electron interfac
+37	275	receiv store patient record display discret lab result receiv electron interfac
+30	276	receiv store patient record display report
+20	288	relay order diagnost test correct destin complet
+35	292	prescript
+20	294	respond queri share laboratori result
+51	298	retriev inform archiv
+30	299	retriev display store export hitsp document
+106	300	save note progress prior final note retain author date time save note progress final author date time save document audit trail
+106	301	save note progress prior final note
+46	302	save report paramet generat subsequ report
+20	304	schedul radiolog test
+16	305	select cpt evalu manag code base data find clinic encount
+20	308	send queri check status test order
+19	310	send queri retriev immun inform immun registri import immun record ehr
+19	312	send report patient immun immun registri
+35	313	send electron prescript pharmaci
+20	314	send order laboratori test
+34	314	send order laboratori test
+29	316	send data regist patient clinic trial
+16	318	send electron prescript pharmaci includ structur cod sig instruct
+35	318	send electron prescript pharmaci includ structur cod sig instruct
+16	320	send text cod allergi inform electron prescript ncpdp script newrx free text field messag drug segment dru
+16	321	send store receiv cod medic inform
+30	321	send store receiv cod medic inform
+74	322	set sever level drug interact warn display
+30	328	store display administr document privaci notic
+31	329	store identifi patient record
+30	330	store display print patient consent form
+35	331	submit prescript electron
+41	331	submit prescript electron
+2	332	support ihe iti integr healthcar enterpris infrastructur framework document sourc regist document set
+37	332	support ihe iti integr healthcar enterpris infrastructur framework document sourc regist document set
+2	333	support ihe iti integr healthcar enterpris infrastructur framework document consum queri registri transact retriev document transact
+37	333	support ihe iti integr healthcar enterpris infrastructur framework document consum queri registri transact retriev document transact
+37	336	updat diseas manag guidelin refer materi
+16	340	util ucum cod unit laboratori result
+13	342	view outstand order patient oppos outstand order singl patient
+30	343	store demograph inform patient medic record separ discret data field data extract tool retriev data
+15	346	access chart restrict break glass occur audit overrid
+6	347	access chart restrict mean appropri author user break glass emerg situat
+50	347	access chart restrict mean appropri author user break glass emerg situat
+32	350	captur data element cardiac catheter discret data date procedur cpt cod test type multipl select capabl requir type intervent select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+32	351	captur data element cardiothorac surgeri discret data element date procedur cpt cod test type multipl select capabl requir procedur perform select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+36	352	access view ui ehr final report import extern sourc direct enter ehr
+32	355	captur data element ep procedur discret data date procedur cpt cod test type multipl select capabl requir procedur perform select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+17	359	creat cv specif risk factor includ limit diabet hyperlipidemia hypertens histori cardiovascular diseas famili histori tobacco
+30	359	creat cv specif risk factor includ limit diabet hyperlipidemia hypertens histori cardiovascular diseas famili histori tobacco
+11	361	document display vital sign measur collect current patient encount
+11	366	includ vital sign measur collect patient encount trend worksheet
+18	368	link data devic implant captur cv implant procedur display set data surgic summari report
+106	369	link procedur data patient diagnosi
+18	369	link procedur data patient diagnosi
+107	369	link procedur data patient diagnosi
+60	374	secur remot access patient data applic
+19	379	produc report vaer vaccin advers event report link problem immun episod
+19	391	inform clinician recommend requir immun due base patient risk factor criterion identifi wide accept immun schedul recommend
+30	391	inform clinician recommend requir immun due base patient risk factor criterion identifi wide accept immun schedul recommend
+19	393	updat refer immun schedul guidelin mechan base immun miss due demand reason includ limit updat extern guidelin note provid updat immun schedul vaccin add document grid updat analysi miss due immun updat
+11	394	track vital sign time includ norm
+58	395	final note chang status note progress complet subsequ record retain origin
+28	397	mean notifi admit offic personnel ed patient requir hospit admiss
+16	398	allergi inform cod searchabl structur data unstructur data subject automat text search parser engin
+36	399	system access phi web browser interfac html http includ capabl encrypt data communic network ssl html http note web browser interfac perimet protect enterpris network
+6	400	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+50	400	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+53	400	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+60	400	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+65	400	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+5	401	access control rbac support role base access control complianc permiss catalog
+6	401	access control rbac support role base access control complianc permiss catalog
+45	401	access control rbac support role base access control complianc permiss catalog
+50	401	access control rbac support role base access control complianc permiss catalog
+53	401	access control rbac support role base access control complianc permiss catalog
+55	401	access control rbac support role base access control complianc permiss catalog
+60	401	access control rbac support role base access control complianc permiss catalog
+65	401	access control rbac support role base access control complianc permiss catalog
+69	401	access control rbac support role base access control complianc permiss catalog
+52	403	archiv health record inform clinician retriev archiv inform
+6	407	associ permiss user access control access right assign user user group access right assign group addit access right assign restrict base context transact
+45	407	associ permiss user access control access right assign user user group access right assign group addit access right assign restrict base context transact
+50	407	associ permiss user access control access right assign user user group access right assign group addit access right assign restrict base context transact
+106	409	save note progress prior final note retain author date time save note final note
+58	409	save note progress prior final note retain author date time save note final note
+50	410	author administr enabl disabl audit event group relat event proper collect evid complianc polici note respons risk analysi manag varieti organiz polici oper limit
+6	411	authent user access protect resourc phi allow includ connect network mobil devic
+50	411	authent user access protect resourc phi allow includ connect network mobil devic
+60	411	authent user access protect resourc phi allow includ connect network mobil devic
+6	412	communic ident inform domain web servic standard base user authent access control
+51	412	communic ident inform domain web servic standard base user authent access control
+65	412	communic ident inform domain web servic standard base user authent access control
+63	413	detect event mediat generat audit record minimum event includ user session timeout account lockout patient record schedul queri order failur signatur phi export print phi import secur administr note respons audit secur event mediat mediat event event activ role allow caus happen opportun detect expect creat audit log entri secur event mediat
+15	414	generat backup copi applic data secur credenti file
+60	414	generat backup copi applic data secur credenti file
+29	421	captur demograph inform part patient record demograph inform minimum includ patient date birth gender intern patient id number account number
+31	421	captur demograph inform part patient record demograph inform minimum includ patient date birth gender intern patient id number account number
+35	428	captur user date stamp prescript relat event
+74	429	check report allergi interact potenti advers reaction medic order
+30	429	check report allergi interact potenti advers reaction medic order
+74	430	check alert provid interact prescrib drug medic current medic list
+13	432	display report medic list
+31	432	display report medic list
+28	433	display laboratori result pend time patient discharg
+18	433	display laboratori result pend time patient discharg
+20	433	display laboratori result pend time patient discharg
+28	434	display radiolog result pend time patient discharg
+18	434	display radiolog result pend time patient discharg
+11	436	display request lab result receiv electron interfac
+36	436	display request lab result receiv electron interfac
+37	436	display request lab result receiv electron interfac
+6	437	enforc limit configur consecut invalid access attempt user
+68	437	enforc limit configur consecut invalid access attempt user
+110	438	protect possibl malici user authent attempt mechan lock releas administr lock configur time period delay login prompt configur delay algorithm
+6	439	enforc restrict set access need administr cleric nurs doctor process act behalf user perform task
+50	439	enforc restrict set access need administr cleric nurs doctor process act behalf user perform task
+70	439	enforc restrict set access need administr cleric nurs doctor process act behalf user perform task
+75	440	format export record time stamp utc base iso correspond novemb eastern standard time
+6	442	includ document custom guidelin configur ehr secur control support secur reliabl oper includ limit creation modif deactiv user account manag role reset password configur password constraint audit log
+15	442	includ document custom guidelin configur ehr secur control support secur reliabl oper includ limit creation modif deactiv user account manag role reset password configur password constraint audit log
+6	444	includ document minim privileg servic protocol ehr function servic
+32	447	includ document explain error perform messag user administr action requir
+5	448	includ document item servic php web servic network http ftp proper oper servic includ justif servic protocol inform healthcar facil proper configur network defens firewal router
+60	448	includ document item servic php web servic network http ftp proper oper servic includ justif servic protocol inform healthcar facil proper configur network defens firewal router
+31	450	present set patient identifi inform interact patient record includ minimum patient medic record number gender date birth
+6	456	prohibit user read access audit record user grant explicit protect store audit record unauthor delet prevent modif audit record
+15	456	prohibit user read access audit record user grant explicit protect store audit record unauthor delet prevent modif audit record
+35	461	mean creat outpati prescript durabl item equip requir prescript
+38	461	mean creat outpati prescript durabl item equip requir prescript
+38	462	mean creat outpati prescript detail adequ correct fill administr
+34	463	mean document descript medic medic purpos medic unknown
+28	465	mean edit discharg instruct patient
+18	465	mean edit discharg instruct patient
+28	469	mean manag discharg instruct
+18	469	mean manag discharg instruct
+58	469	mean manag discharg instruct
+58	472	mechan manag document clinic requir discharg patient
+18	473	summari ed visit includ limit arriv time respons provid chief complaint acuiti assign diagnosi disposit discharg admit transfer time disposit diagnost studi treatment medic discharg instruct
+15	477	author administr capabl read audit inform audit record way audit record manner suitabl user interpret inform capabl generat report base rang date time audit record collect export log text format manner correl base time utc synchron
+50	477	author administr capabl read audit inform audit record way audit record manner suitabl user interpret inform capabl generat report base rang date time audit record collect export log text format manner correl base time utc synchron
+25	478	brows search medic therapeut class order medic
+52	478	brows search medic therapeut class order medic
+6	481	author administr assign restrict privileg
+46	481	author administr assign restrict privileg
+50	481	author administr assign restrict privileg
+55	481	author administr assign restrict privileg
+111	481	author administr assign restrict privileg
+81	483	member medic team manag view patient assign care
+88	483	member medic team manag view patient assign care
+6	488	access view print patient data previous admiss document type reason access
+15	489	addend correct note final retain origin document delet retain audit trail metadata
+32	490	automat alert provid miss invalid data requir comput dose dose type
+55	502	display manag assign remov modifi assign medic team individu team member patient
+88	502	display manag assign remov modifi assign medic team individu team member patient
+29	505	display patient wait regist
+31	507	display number patient admit hospit remain emerg depart
+18	511	document patient chart action relat test result receiv discharg patient
+58	511	document patient chart action relat test result receiv discharg patient
+31	515	document referr provid facil includ address phone number patient discharg ed
+58	515	document referr provid facil includ address phone number patient discharg ed
+106	519	generat instruct pertin patient specif problem diagnosi procedur perform
+36	520	generat report structur clinic administr data intern extern report tool
+61	522	identifi current physic locat patient entir visit ed includ date time patient enter locat
+41	525	identifi ident cosign author note record date time origin author identifi signatur
+18	526	includ discharg summari detail care requir follow return visit time care
+58	526	includ discharg summari detail care requir follow return visit time care
+7	528	includ detail care follow return visit time care
+11	529	includ test procedur result part referr report
+20	529	includ test procedur result part referr report
+21	532	maintain discret list order medic
+37	533	manag list follow physician offic clinic
+88	538	manag display task remain individu member medic team medic team
+88	542	organ display team individu member assign
+50	543	overrid mask mask part ehr emerg specif situat scope practic organiz polici jurisdict law overrid requir level author access child abus photograph requir high level author
+80	547	queri patient form identif
+31	554	retriev medic record number hospit adt addit identifi data
+116	565	relat medic allergi medic facilit allergi check decis support medic order
+34	565	relat medic allergi medic facilit allergi check decis support medic order
+38	567	send current medic list discharg medic patient home medic medic prescrib discharg outpati document sourc physician offic emr health inform exchang hie
+58	567	send current medic list discharg medic patient home medic medic prescrib discharg outpati document sourc physician offic emr health inform exchang hie
+30	568	store retriev demograph inform discret data
+30	569	store lab result data element receiv electron interfac patient record
+36	569	store lab result data element receiv electron interfac patient record
+37	569	store lab result data element receiv electron interfac patient record
+2	573	support integr hospit system facilit patient registr ed care process inform minimum retriev hospit inform system patient date birth gender
+37	573	support integr hospit system facilit patient registr ed care process inform minimum retriev hospit inform system patient date birth gender
+15	574	support log common audit engin schema transport audit log specif ihe audit trail node authent atna profil
+38	575	support medic record entri date author identifi law regul hospit polici authent write signatur electron signatur comput key
+41	575	support medic record entri date author identifi law regul hospit polici authent write signatur electron signatur comput key
+53	575	support medic record entri date author identifi law regul hospit polici authent write signatur electron signatur comput key
+37	577	support protect integr protect health inform phi deliv internet open network hash open protocol tl ssl ipsec xml digit signatur successor
+6	578	support remov user privileg delet user purpos criterion remov user privileg maintain histori user
+45	578	support remov user privileg delet user purpos criterion remov user privileg maintain histori user
+54	578	support remov user privileg delet user purpos criterion remov user privileg maintain histori user
+15	579	support reconstruct user step document encount audit function includ captur multipl author success author alter prior author inform interrupt document incomplet note addit alter complet note
+34	583	updat medic list prescrib medic
+6	584	detect inact interact session prevent view access session termin session initi session lock remain effect user reestablish access identif authent procedur inact timeout configur
+63	584	detect inact interact session prevent view access session termin session initi session lock remain effect user reestablish access identif authent procedur inact timeout configur
+12	585	prior user login display configur notic warn access author user
+6	585	prior user login display configur notic warn access author user
+50	585	prior user login display configur notic warn access author user
+58	605	hie request summari patient record data document hitsp transact packag manag share document updat ihe ihe xca
+15	615	secur interconnect system hie support audit log activ occur interconnect system
+6	621	hie record request author author control
+15	628	hie conduct regular audit
+67	628	hie conduct regular audit
+15	629	hie creat audit record password
+6	633	hie remot access control
+65	633	hie remot access control
+66	633	hie remot access control
+67	633	hie remot access control
+68	633	hie remot access control
+5	634	hie access view medic histori phr hitsp interoper specif ccd ihe
+5	641	hie perform role document consum document sourc document repositori document registri patient ident sourc document hitsp transact packag manag share document updat ihe ihe xca hitsp compon registr summari medic histori specif continu care document ccd healthcar summari document updat hitsp
+5	645	hie perform role sender receiv clinic laboratori result hitsp compon lab messag compon ehr lab terminolog
+20	645	hie perform role sender receiv clinic laboratori result hitsp compon lab messag compon ehr lab terminolog
+20	646	hie perform role sender receiv clinic laboratori result cda hitsp compon lab report document structur content terminolog hitsp compon ehr lab terminolog
+5	647	hie perform role sender receiv clinic laboratori result cda hitsp compon lab report document structur content terminolog hitsp compon lab messag compon ehr lab terminolog
+20	647	hie perform role sender receiv clinic laboratori result cda hitsp compon lab report document structur content terminolog hitsp compon lab messag compon ehr lab terminolog
+5	648	hie perform role sender receiv encount document document hitsp compon encount document
+5	649	hie perform role sender receiv encount messag document hitsp compon encount messag
+5	650	hie perform role sender receiv radiolog messag document hitsp compon radiolog messag
+5	651	hie perform role sender receiv resourc util messag document hitsp compon resourc util messag
+35	654	hie respond request prescript chang pharmaci ncpdp script rxchg chgres
+35	656	hie send cancel prescript messag pharmaci ncpdp script canrx canr
+35	659	hie send electron prescript pharmaci ncpdp script newrx
+5	660	hie send receiv ccd healthcar summari document updat hitsp
+16	661	hie send electron prescript pharmaci includ structur cod sig instruct ncpdp script
+35	661	hie send electron prescript pharmaci includ structur cod sig instruct ncpdp script
+30	662	hie capabl collect store transmit inform patient design person health inform
+60	665	hie implement firewal protect prevent unauthor access
+5	672	hie perform translat ncpdp eprescrib messag eprescrib messag allow medicar part deliveri system communic retail pharmaci
+6	676	hie mean establish effect date expir date end user author access inform hie
+50	676	hie mean establish effect date expir date end user author access inform hie
+5	679	hie sender data hie evid receipt inform hitsp lab transact criterion consid meet establish secur peer peer communic
+5	680	hie requir send system evid origin inform evid verifi hie lab transact criterion consid meet establish secur peer peer communic
+1	682	hie support consum request receiv access disclosur report identifi hie user view updat exchang access clinic data
+1	683	access data function exceed hie access user type role
+6	683	access data function exceed hie access user type role
+45	683	access data function exceed hie access user type role
+50	683	access data function exceed hie access user type role
+55	683	access data function exceed hie access user type role
+51	685	send user ident inform hie hie identifi uniqu user ident send hie ensur uniqu hie
+78	685	send user ident inform hie hie identifi uniqu user ident send hie ensur uniqu hie
+7	686	support identif origin sourc author document origin prior encount bring current encount function tool exampl templat default creat encount note mechan retain edit trail portion note
+28	687	admiss discharg hospit permit clinician design home medic continu discontinu
+28	688	admiss discharg chang level care hospit stay captur provid signatur medic reconcili complet
+18	688	admiss discharg chang level care hospit stay captur provid signatur medic reconcili complet
+28	689	admiss discharg chang level care retain histori medic reconcili includ prior medic review medic medic order signatur provid complet review subsequ review
+58	692	discharg communic current weight includ date time measur provid care
+28	693	discharg communic discharg medic allergi provid care
+18	693	discharg communic discharg medic allergi provid care
+58	693	discharg communic discharg medic allergi provid care
+77	694	chang level care icu surgeri discharg display prior activ medic order provid review write order
+27	696	order type captur display ident user date time order sign renew modifi discontinu
+20	699	medic requir consider laboratori test result dose check inappropri dose inform clinician order
+30	701	assur secur polici enforc risk mitig defin identifi secur relev event data collect communic determin polici regul risk analysi mechan determin record format support analyt report need
+115	708	facil make custom knowledg base custom overwrit futur upgrad
+16	709	creat rule alert includ access trigger cod structur data databas
+54	709	creat rule alert includ access trigger cod structur data databas
+3	711	support allergi inform clinic system softwar modul
+6	712	prevent sensit diagnosi view print access user privileg
+85	712	prevent sensit diagnosi view print access user privileg
+3	713	capabl produc busi version clinic document stamp entri method creation entri includ limit direct entri integr hardwar keyboard mous recognit default inform document form templat object includ user stamp origin author forward previous note content includ user stamp origin author extern
+116	721	capabl time notif order dispens administ medic manufactur fda recal discontinu
+15	724	author administr set inclus exclus audit event base organiz polici oper
+50	724	author administr set inclus exclus audit event base organiz polici oper
+16	726	import industri standard cod scheme cpt snome
+108	726	import industri standard cod scheme cpt snome
+6	727	restrict access individu order set user role depart
+45	727	restrict access individu order set user role depart
+53	727	restrict access individu order set user role depart
+110	727	restrict access individu order set user role depart
+111	727	restrict access individu order set user role depart
+19	729	clinician identifi display due overdu order immun
+77	730	display individu order order set order detail clinician review
+6	731	hospit design access individu order user role depart
+45	731	hospit design access individu order user role depart
+52	731	hospit design access individu order user role depart
+53	731	hospit design access individu order user role depart
+41	734	provid redirect notif order requir signatur provid
+98	734	provid redirect notif order requir signatur provid
+116	736	appli decis support order order set order write individu
+15	737	audit receipt document captur retain author sourc document
+55	737	audit receipt document captur retain author sourc document
+31	739	identifi patient specif medic
+89	739	identifi patient specif medic
+31	745	demonstr generat emb transact id track number patient chart output export uniqu instanc patient chart print electron communic export
+38	749	hospit configur order requir
+41	749	hospit configur order requir
+32	750	hospit order requir
+35	750	hospit order requir
+38	750	hospit order requir
+41	750	hospit order requir
+41	751	order provid rout order order activ
+7	752	defin time medic order singl encount includ design start date stop date time administ unschedul medic remain visibl activ order
+28	753	design order set futur date activ
+65	755	document manual method verifi right inform bar code work bar code reader work
+45	757	prohibit verbal order user role
+7	759	record date time minut consent refus deferr status relat administr immun time encount includ discret data element decis decid status decid parent legal guardian medic power attorney event refus immun record multipl discret reason vaccin refus
+7	760	repeat entir order set patient previous encount encount
+116	761	report alert notif provid respons occur medic order process place modifi cancel
+34	762	report order nonformulari medic
+5	765	transmit clinic inform inform system standard retain level cod structur clinic data architectur
+16	765	transmit clinic inform inform system standard retain level cod structur clinic data architectur
+6	767	capac author entiti access ehr agre part identifi audit subject authent author access control function
+50	767	capac author entiti access ehr agre part identifi audit subject authent author access control function
+15	775	traceabl audit path clinic document substanti inform
+37	779	access point task complet chart refer inform clinic guidelin protocol administr polici practic
+74	780	interact alert time medic
+25	781	brows search drug therapeut class order medic
+52	781	brows search drug therapeut class order medic
+116	782	action alert select recommend altern alert return user previous place order
+109	784	identifi patient status activ admit patient inact discharg patient
+20	789	guidanc order medic requir consider laboratori test result dose
+26	792	clinician save frequent approv hospit order set favorit facilit retriev order
+26	793	clinician save frequent institut approv order order set favorit prefer facilit retriev order
+27	801	cosign order retain display ident provid order
+27	802	cosign order retain display ident order cosign provid
+6	813	hospit defin user role access order set manag
+45	813	hospit defin user role access order set manag
+51	813	hospit defin user role access order set manag
+52	813	hospit defin user role access order set manag
+74	814	hospit exclud therapeut categori drug pair interact therapeut overlap check
+19	818	immun administr record print
+19	820	inform clinician immun recommend cdc schedul
+74	823	accept updat drug interact databas
+13	828	access order patient view
+1	830	access refer inform
+74	834	alert user time medic drug interact allergi formulari check perform uncod medic free text medic
+28	838	entri order activ futur date time includ admiss order discharg order order
+19	841	amend immun administr document includ part legal medic record
+74	843	appli interact check order order set order individu
+52	844	assign clinician team team defin group clinician share respons cover group patient
+88	844	assign clinician team team defin group clinician share respons cover group patient
+16	845	associ order type includ medic order relat clinic problem diagnosi code descript
+38	846	attach comment individu schedul dose includ part legal medic record
+19	847	captur reaction specif immun
+74	851	captur maintain reason overrid interact warn trigger time medic
+7	853	captur maintain discret data element ident provid specif patient encount
+16	856	captur maintain discret data code descript order type includ order
+19	860	captur immun administr detail discret data includ immun type dose date time administr rout site lot number expir date manufactur user id
+31	860	captur immun administr detail discret data includ immun type dose date time administr rout site lot number expir date manufactur user id
+19	867	captur discret field reaction specif immun
+116	872	chang order medic direct medic list clinic decis support alert interact check occur order entri occur
+74	874	check current medic order drug allergi allergi document
+30	874	check current medic order drug allergi allergi document
+74	880	check potenti interact medic current medic alert user time medic potenti interact exist
+34	887	configur order order set default order detail
+19	901	display ccd document subset hitsp specif medic immun histori modul file intact document ehr
+19	902	display ccd document subset hitsp specif medic immun histori modul file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+3	904	display ccd document subset hitsp specif registr modul file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+106	906	display view problem diagnosi list
+44	907	display select secondari corollari order recommend conjunct primari order
+77	909	display home medic provid review medic reconcili write admiss order
+31	913	display patient identif number age date birth order screen
+20	919	display relev laboratori test result enter order
+31	920	display patient take medic
+19	924	display date time immun dose administ
+38	926	display order date time rout administr dose schedul medic
+13	927	display patient weight indic patient weight record medic order screen
+31	927	display patient weight indic patient weight record medic order screen
+74	928	display demand potenti allergi interact interact current medic
+19	933	document clinic assess pertin immun administr
+34	935	document complex medic order includ dose base physic status laboratori valu
+74	941	enter structur respons overrid warn
+30	945	enter vaccin dose schedul advanc offici cdc schedul updat alert provid due
+3	952	generat format valid hitsp document subset condit subset modul declar templat full level structur entri discret field narrat text hitsp standard
+3	953	generat format valid hitsp document subset medic immun histori modul declar templat full level structur entri discret field narrat text hitsp standard
+19	953	generat format valid hitsp document subset medic immun histori modul declar templat full level structur entri discret field narrat text hitsp standard
+3	954	generat format valid hitsp document subset registr modul declar templat full level structur entri discret field narrat text hitsp standard
+55	955	generat format level ccd document narrat section conform hitsp specif allergi content inform
+19	956	generat format level ccd document narrat section conform hitsp specif medic immun histori inform modul
+46	956	generat format level ccd document narrat section conform hitsp specif medic immun histori inform modul
+46	957	generat format level ccd document narrat section conform hitsp specif registr subset
+55	957	generat format level ccd document narrat section conform hitsp specif registr subset
+10	958	generat clinic clinician respons patient care base rule
+20	964	includ order set order type includ limit medic laboratori test imag studi procedur referr
+34	964	includ order set order type includ limit medic laboratori test imag studi procedur referr
+19	970	immun administr
+34	972	medic order medic screen alert medic administr
+74	974	inform clinician potenti interact
+16	977	maintain code list medic includ uniqu identifi medic
+72	977	maintain code list medic includ uniqu identifi medic
+16	979	map common term synonym defin nomenclatur eas codifi problem select
+38	986	notifi order clinician order requir signatur verbal telephon order signatur
+41	986	notifi order clinician order requir signatur verbal telephon order signatur
+98	988	permit order clinician forward current futur expir order notif clinician
+25	992	present medic administ select rang
+106	996	print list
+34	997	print order order type
+11	1000	access view capabl relev lab result medic order administr
+115	1001	access test procedur instruct custom end user
+6	1001	access test procedur instruct custom end user
+44	1015	renew exist medic order requir order inform
+3	1015	renew exist medic order requir order inform
+106	1019	requir problem diagnosi order compon
+35	1020	respond request prescript chang pharmaci
+31	1021	search patient record identifi individu patient specif problem diagnosi
+25	1023	select order detail includ strength rout frequenc comment
+35	1024	send cancel prescript messag pharmaci
+80	1026	send queri coordin patient identif
+35	1028	send electron prescript discharg medic allergi ncpdp script newrx
+16	1029	send medic order updat pharmaci util code medic
+16	1032	send text cod allergi inform electron prescript ncpdp script newrx free text field messag drug segment dru
+109	1033	separ display activ problem problem
+74	1034	set elaps time paramet patient locat purpos duplic order check
+74	1035	set elaps time paramet purpos duplic order check
+32	1039	sign chart entri requir
+2	1048	support option transact document sourc actor ihe iti integr healthcar enterpris infrastructur framework
+37	1048	support option transact document sourc actor ihe iti integr healthcar enterpris infrastructur framework
+16	1057	updat file industri standard cod scheme cpt snome time interv order file current
+108	1057	updat file industri standard cod scheme cpt snome time interv order file current
+19	1060	updat refer immun schedul guidelin demand reason includ limit updat extern guidelin note provid updat immun schedul vaccin add document grid updat analysi miss due immun updat
+19	1061	view immun administr histori includ clinician date time
+12	1065	view test result medic administr
+11	1065	view test result medic administr
+20	1065	view test result medic administr
+12	1066	view test result order process
+116	1066	view test result order process
+11	1066	view test result order process
+20	1066	view test result order process
+19	1070	view immun order write administr
+74	1075	view rational drug interact alert
+30	1076	time medic alert user base result laboratori test patient increas risk advers effect medic
+30	1077	allergi document check potenti interact allergi patient current medic alert user interact exist
+55	1080	hospit assign level medic check base user role user depart specialti
+6	1082	identifi user access view print patient data previous admiss offic encount document type identifi person reason access
+31	1082	identifi user access view print patient data previous admiss offic encount document type identifi person reason access
+15	1083	ident user print problem diagnosi list audit report retain audit trail
+15	1086	requir document audit support function vendor provid user guid support document includ identifi retrospect reconstruct data element audit log includ date time
+32	1086	requir document audit support function vendor provid user guid support document includ identifi retrospect reconstruct data element audit log includ date time
+37	1090	support proof integr origin document manner verifi parti support standard identifi recommend health inform technolog standard panel
+15	1091	support nation provid identifi npi ehr audit log identifi individu provid situat npi individu singl uniqu intern provid identifi assign
+19	1092	synchron immun histori public health immun registri applic law regul
+15	1095	export allergi enter wrong patient correct patient record audit trail creat incorrect correct patient record
+15	1096	export medic enter wrong patient correct patient record audit trail creat incorrect correct patient record
+31	1096	export medic enter wrong patient correct patient record audit trail creat incorrect correct patient record
+15	1097	export problem enter wrong patient correct patient record audit trail creat incorrect correct patient record
+30	1101	notifi receiv depart order action renew modifi discontinu
+15	1102	audit log remain oper oper user function oper unavoid technic circumst softwar problem technic failur full storag capac delet alter content audit log allow user support output version audit log transmiss print export show detail event

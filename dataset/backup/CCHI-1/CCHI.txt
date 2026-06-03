@@ -1,0 +1,703 @@
+1	improv access onlin clinic inform result
+2	integr compon patient record comprehens intellig clinic inform access report
+3	multipl integr inform includ cut past compon boilerpl capabl templat decreas amount duplic entri data
+4	easi improv user interfac reflect industri standard principl usabl design
+5	communic protocol transfer messag packag
+6	set busi rule document type user class control access document report verif sign
+7	support ambulatori care date captur project captur encount data workload credit captur clinic relev data remind report
+8	progress note templat
+9	creation person templat fit specif individu practic
+10	includ clinic remind relev inform provid point care improv patient care
+11	includ graph featur user view lab test result vital sign graph
+12	mean view patient demograph allergi advers reaction post caution warn allergi advanc direct clinic remind current medic problem appoint
+13	includ report construct featur site individu run relat patient data includ health summari vital cumul nutrit assess daili order summari order summari date rang report
+14	support access secur control
+15	support audit capabl
+16	support requir codifi data includ diagnosi data code
+17	capabl captur store risk social medic factor includ limit tobacco histori includ number year pack day ppd alcohol histori drug histori occup environ marit status occup religi prefer ethnic healthcar surrog alert repres alert
+18	document discharg summari hospit data procedur inform
+19	captur histori receiv immun
+20	includ capabl order laboratori test review result
+21	medic order fill local stock medic provid full audit medic order medic profil
+22	pediatr function includ pediatr progress note templat base indian health servic ih progress note templat american academi pediatr bright futur templat
+23	progress note templat base ih progress note templat
+24	improv effici enter order
+25	user quick click specif order
+26	option user quick set order frequent order
+27	order user sign
+28	capabl discharg transfer order
+29	regist patient type
+30	capabl captur store risk social medic factor patient
+31	physician offic social secur number medic record number identifi patient
+32	support requir codifi data qualiti improv measur
+33	trigger registr remind patient meet elig requir program
+34	includ standard laboratori medic order file
+35	includ print prescript signatur fax prescript local pharmaci electron signatur
+36	platform build interfac extern lab servic enabl autom order entri result report
+37	open sourc integr platform build interfac manag system
+38	requir handwritten signatur outpati medic order schedul schedul control substanc due dea polici
+39	pilot program smart card digit sign medic order
+40	requir smart card reader smart card pin digit sign order
+41	requir order document progress note report health summari electron signatur
+42	releas order servic activ sign requir signatur
+43	requir signatur order order design sign chart generic order requir signatur
+44	complet order set predefin person
+45	implement user class hierarchi identifi role user fulfil hospit
+46	tool creat busi rule appli document member group
+47	automat consid member user class member superclass class
+48	automat includ membership user class member subclass class
+49	design kernel person class file accommod hcfa nation provid taxonomi
+50	method identifi author sign order
+51	defin popul retriev inform user class
+52	user class defin narrowli specif servic
+53	user class vista replac complement secur key
+54	infinit hierarchi subclass creat user hierarchi class structur
+55	document type inherit author high level class assign role
+56	impos limit depth specif user class hierarchi site choos develop
+57	concurr membership user class
+58	tiu includ track discharg summari progress note
+59	tiu boilerpl cut past capabl
+60	vista applic access user class file determin role employe
+61	requir provid locat date time encount data enter visit telephon call patient
+62	requir servic connect provid locat date diagnosi procedur visit inform enter enount form receiv workload credit
+63	timeout period inact
+64	user user continu time
+65	requir entri access code verifi code gain access
+66	store name user view remot data remot site databas
+67	audit sensit record enabl site follow record access remot locat
+68	limit user site access remot retriev data
+69	user hold key view clinic user full access privileg problem list option
+70	view user hold orema key cleric user verifi remov restor view remov option
+71	enforc access level problem enter encount form problem enter encount form cleric personnel leav unverifi
+72	requir uniqu match medic dosag rout schedul field inpati medic cpr item list requir medic schedul field item list inpati medic dosag rout entri rout medic rout file
+73	order check
+74	background check duplic order interact criterion user choos
+75	user enter time format
+76	requir time enter time clock
+77	requir user review sign chang user enter order document unsign
+78	highlight blue place entri field patient user type charact uniqu identifi list
+79	wait user explicit select item mous keyboard user enter charact uniqu identifi item
+80	display box list match cpr find patient digit social secur number
+81	user group patient list provid team specialti clinic ward
+82	set charact includ uppercas lowercas latin alphabet charact number special charact
+83	display messag indic patient pay medic servic evalu
+84	display messag patient data legaci site consolid display user access
+85	record sensit view author user
+86	display messag tell user select patient deceas
+87	display messag match match find user partial enter patient digit social secur number
+88	creation patient list team list simplifi task review patient chart order sign order note list base ward clinic team group
+89	patient list person quick locat patient patient list
+90	clinician creat patient list sign cosign
+91	ensur team member receiv inform patient patient list tie notif team
+92	notif renew user decid alert user view
+93	sort notif base column head urgenc valu high moder low cpr paramet orb urgenc tiu alert moder urgenc alert paramet urgenc low
+94	sort notif base column head alert alert trigger new oldest old new
+95	sort notif base column head messag alert messag text alphabet revers alphabet
+96	sort notif base column head forward sort alert alphabet time forward person
+97	store column user sort user exit patient sort column patient screen display
+98	user foward notif site
+99	user disabl unwant notif desir
+100	mandatori notif disabl
+101	retain notif predetermin amount time day destin mailman surrog supervisor
+102	display notif user patient notif forward
+103	sort notif base column head info inform alert preced
+104	sort notif base column head patient alphabet revers alphabet
+105	sort notif base column head locat patient locat alphabet revers alphabet
+106	integr order progress note result procedur diagnosi problem list
+107	updat diagnost procedur code bill purpos code applic time servic provid
+108	check icd cpt code valid date code enter code set implement cac irm personnel choos run option
+109	problem inact code symbol status column
+110	abort user login tab assign user person file restrict patient select prompt
+111	cac respons grant access cpr gui site assign access time user add restrict access need exist user
+112	requir user ace clinic coorind menu list manag interfac assign cpr tab access
+113	requir oeer list defin select patient order grant restrict access cpr gui
+114	mimic tradit order entri process accommod establish clinic practic
+115	design follow hospit work flow pattern local site individu custom make fit specif
+116	order check extend expert support capabl enhanc order entri process
+12	area result multipl patient display filter sort result patient
+106	record author date time note final note
+6	author user updat directori
+45	 
+50	 
+30	associ store link key identifi inform id medic record number patient record
+31	 
+53	 
+17	capabl document current past tobacco quantit fashion
+17	capabl document tobacco cessat counsel provid includ date stamp
+50	capabl indic user vital sign measur fall preset normal rang set author user
+30	capabl record comment patient patient repres accuraci verac inform patient record henceforth patient annot
+30	capabl time order medic administr oppos prescrib alert user base result laboratori test patient increas risk advers effect medic
+31	creat singl patient record patient
+41	display patient electron sign consent form digit signatur standard electron sign consent form maintain patient medic record
+31	ensur secur electron messag patient
+16	list financi administr code
+13	view activ order individu patient
+115	access test procedur instruct custom physician health organ instruct filler order instruct resid provid link extern sourc
+115	access test procedur instruct custom physician health organ instruct patient instruct resid provid link extern sourc
+115	access test procedur instruct custom physician health organ instruct resid provid link extern sourc
+7	assist select cpt evalu manag bill code base codifi clinic inform encount
+16	 
+83	 
+35	electron communic prescrib pharmaci intend recipi medic order
+61	filter display encount base encount characterist includ date servic encount provid diagnosi
+32	capac retain record data product data base archiv minimum requir law
+16	includ standard medic code medic list medic medic databas
+31	field identifi patient exempt report function
+32	administr function allow administr set rule data retent autom archiv data retriev minimum requir law
+74	interact alert time enter problem
+74	interact alert time medic order
+1	protect maintain integr clinic data concurr access
+3	templat input data structur format part clinic document
+25	user select order medic exit process creat order point prior complet user access order subsequ review complet
+1	user result present acknowledg result
+30	accept store patient record display clinic result receiv interfac extern sourc
+36	 
+30	accept store patient record display medic detail extern sourc
+60	access report ehr applic
+10	add remind follow test base medic prescrib
+35	user configur prescript incorpor fix text user specif custom print output prescript
+18	associ diagnosi prescript
+7	associ individu encount diagnosi
+16	associ order medic note codifi problem
+15	audit user instanc patient chart print
+10	automat add remind follow test base medic prescrib
+16	captur store discret data symptom sign clinic histori clinic encount associ data code standard nomenclatur
+30	captur store extern document
+16	captur store list medic agent patient allerg advers reaction standard cod form
+30	captur patient histori presenc absenc condit specif absenc person famili histori specif diagnosi procedur health risk behavior
+16	captur patient histori standard cod form
+30	captur store display manag patient histori
+74	check interact medic order administr oppos prescript alert user time order potenti interact exist
+74	check potenti interact current medic newli enter allergi
+74	check potenti interact medic order administr oppos prescript current medic alert user time order potenti interact exist
+38	cosign note record date time signatur
+41	 
+45	creat assign task user user role
+55	 
+2	creat hardcopi electron report summari inform procedur medic lab immun allergi vital sign
+11	 
+18	 
+41	 
+35	creat prescript medic order suffici inform correct fill dispens pharmaci
+115	creat care plan protocol guidelin document
+44	custom clinic templat
+115	 
+3	 
+8	 
+9	 
+12	display schedul patient appoint popul data entri extern applic interoper
+3	 
+46	display ccd document subset hitsp specif allergi condit content inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+19	display ccd document subset hitsp specif medic immun histori inform file intact document ehr
+19	display ccd document subset hitsp specif medic immun histori inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+46	 
+46	display ccd document subset hitsp specif registr summari inform file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+109	display inact resolv problem
+12	display inform inactiv remov allergi advers reaction list
+3	display medic elig obtain patient insur carrier popul data entri extern applic interoper
+36	 
+20	display current histor test result textual data
+11	display numer result flow sheet graphic form order compar result display valu graph time
+12	display remind diseas manag prevent well servic patient record
+10	 
+35	display problem diagnosi indic print prescript
+20	display user creat instruct prompt order diagnost test procedur
+7	document patient encount
+61	 
+7	document encount mean direct keyboard entri text structur data entri util templat form pick list macro substitut dictat subsequ transcript voic text manual voic recognit
+61	document communic patient record
+51	export structur data remov identifi list hipaa definit limit dataset export hardcopi electron output leav actual phi data unmodifi origin record
+54	 
+20	filter sort result type test test date
+13	filter search order note diagnosi patient record
+106	final note chang status note progress complet subsequ record
+58	 
+53	forward result user
+5	generat cda document consist messag lab document
+74	generat report item overridden report includ date provid patient interact reason overrid
+19	generat format ccd document narrat section structur entri discret field hitsp specif medic immun histori modul subset valu structur entri industri standard rxnorm
+19	generat format ccd document narrat section structur entri discret field hitsp specif medic immun histori modul subset structur entri set adopt rxnorm
+3	generat format ccd document narrat section structur entri discret field hitsp specif registr inform modul subset valu structur entri industri standard rxnorm
+3	generat format ccd document narrat section structur entri discret field hitsp specif registr inform modul subset structur entri set adopt rxnorm
+13	generat hardcopi electron output part individu patient medic record
+2	generat report consist part individu patient medic record patient summari
+13	 
+31	 
+36	generat report clinic administr data intern extern report tool
+13	generat report multipl patient diabet roster
+45	identifi user access individu chart time period includ date time access
+6	identifi inform confidenti make access appropri author user
+50	 
+51	 
+35	identifi pharmaci receiv prescript electron
+41	identifi ident cosign author note record date time origin author ident signatur
+55	 
+55	index retriev scan document base document type date origin document
+115	individu alert address patient specif clinic situat
+9	 
+15	log outgo inform exchang audit form
+16	maintain code list problem
+31	maintain directori identifi requir licens clinician support practic medicin includ minimum state medic licens dea npi upin number
+31	maintain make histor inform demograph data includ prior name address phone number email address
+34	maintain medic order date
+31	merg patient inform patient record singl patient record
+115	modifi standard care plan protocol guidelin document obtain sourc
+10	notifi provid patient due overdu diseas manag prevent well servic
+30	notifi relev provid order copi result receiv
+20	order diagnost test includ lab imag studi
+20	order radiolog test
+45	present list task user user role
+54	 
+55	 
+6	prevent user access design patient chart
+35	print electron fax prescript
+35	receiv display inform receiv electron prescript elig check
+1	receiv store general laboratori result includ differenti preliminari result final result process correct result
+20	 
+16	receiv store microbiolog laboratori result organ cod
+20	 
+20	receiv store microbiolog laboratori result organ record
+16	receiv store microbiolog laboratori result sensit test cod loinc
+20	 
+37	receiv patient registr data intern practic manag
+30	receiv store patient record display discret lab result receiv electron interfac
+36	 
+37	 
+30	receiv store patient record display report
+20	relay order diagnost test correct destin complet
+35	prescript
+20	respond queri share laboratori result
+51	retriev inform archiv
+30	retriev display store export hitsp document
+106	save note progress prior final note retain author date time save note progress final author date time save document audit trail
+106	save note progress prior final note
+46	save report paramet generat subsequ report
+20	schedul radiolog test
+16	select cpt evalu manag code base data find clinic encount
+20	send queri check status test order
+19	send queri retriev immun inform immun registri import immun record ehr
+19	send report patient immun immun registri
+35	send electron prescript pharmaci
+20	send order laboratori test
+34	 
+29	send data regist patient clinic trial
+16	send electron prescript pharmaci includ structur cod sig instruct
+35	 
+16	send text cod allergi inform electron prescript ncpdp script newrx free text field messag drug segment dru
+16	send store receiv cod medic inform
+30	 
+74	set sever level drug interact warn display
+30	store display administr document privaci notic
+31	store identifi patient record
+30	store display print patient consent form
+35	submit prescript electron
+41	 
+2	support ihe iti integr healthcar enterpris infrastructur framework document sourc regist document set
+37	 
+2	support ihe iti integr healthcar enterpris infrastructur framework document consum queri registri transact retriev document transact
+37	 
+37	updat diseas manag guidelin refer materi
+16	util ucum cod unit laboratori result
+13	view outstand order patient oppos outstand order singl patient
+30	store demograph inform patient medic record separ discret data field data extract tool retriev data
+15	access chart restrict break glass occur audit overrid
+6	access chart restrict mean appropri author user break glass emerg situat
+50	 
+32	captur data element cardiac catheter discret data date procedur cpt cod test type multipl select capabl requir type intervent select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+32	captur data element cardiothorac surgeri discret data element date procedur cpt cod test type multipl select capabl requir procedur perform select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+36	access view ui ehr final report import extern sourc direct enter ehr
+32	captur data element ep procedur discret data date procedur cpt cod test type multipl select capabl requir procedur perform select customiz list option multipl select capabl requir id physician perform procedur multipl input capabl requir
+17	creat cv specif risk factor includ limit diabet hyperlipidemia hypertens histori cardiovascular diseas famili histori tobacco
+30	 
+11	document display vital sign measur collect current patient encount
+11	includ vital sign measur collect patient encount trend worksheet
+18	link data devic implant captur cv implant procedur display set data surgic summari report
+106	link procedur data patient diagnosi
+18	 
+107	 
+60	secur remot access patient data applic
+19	produc report vaer vaccin advers event report link problem immun episod
+19	inform clinician recommend requir immun due base patient risk factor criterion identifi wide accept immun schedul recommend
+30	 
+19	updat refer immun schedul guidelin mechan base immun miss due demand reason includ limit updat extern guidelin note provid updat immun schedul vaccin add document grid updat analysi miss due immun updat
+11	track vital sign time includ norm
+58	final note chang status note progress complet subsequ record retain origin
+28	mean notifi admit offic personnel ed patient requir hospit admiss
+16	allergi inform cod searchabl structur data unstructur data subject automat text search parser engin
+36	system access phi web browser interfac html http includ capabl encrypt data communic network ssl html http note web browser interfac perimet protect enterpris network
+6	access control rbac support capabl oper rbac infrastructur conform ansi incit american nation standard inform technolog role base access control
+50	 
+53	 
+60	 
+65	 
+5	access control rbac support role base access control complianc permiss catalog
+6	 
+45	 
+50	 
+53	 
+55	 
+60	 
+65	 
+69	 
+52	archiv health record inform clinician retriev archiv inform
+6	associ permiss user access control access right assign user user group access right assign group addit access right assign restrict base context transact
+45	 
+50	 
+106	save note progress prior final note retain author date time save note final note
+58	 
+50	author administr enabl disabl audit event group relat event proper collect evid complianc polici note respons risk analysi manag varieti organiz polici oper limit
+6	authent user access protect resourc phi allow includ connect network mobil devic
+50	 
+60	 
+6	communic ident inform domain web servic standard base user authent access control
+51	 
+65	 
+63	detect event mediat generat audit record minimum event includ user session timeout account lockout patient record schedul queri order failur signatur phi export print phi import secur administr note respons audit secur event mediat mediat event event activ role allow caus happen opportun detect expect creat audit log entri secur event mediat
+15	generat backup copi applic data secur credenti file
+60	 
+29	captur demograph inform part patient record demograph inform minimum includ patient date birth gender intern patient id number account number
+31	 
+35	captur user date stamp prescript relat event
+74	check report allergi interact potenti advers reaction medic order
+30	 
+74	check alert provid interact prescrib drug medic current medic list
+13	display report medic list
+31	 
+28	display laboratori result pend time patient discharg
+18	 
+20	 
+28	display radiolog result pend time patient discharg
+18	 
+11	display request lab result receiv electron interfac
+36	 
+37	 
+6	enforc limit configur consecut invalid access attempt user
+68	 
+110	protect possibl malici user authent attempt mechan lock releas administr lock configur time period delay login prompt configur delay algorithm
+6	enforc restrict set access need administr cleric nurs doctor process act behalf user perform task
+50	 
+70	 
+75	format export record time stamp utc base iso correspond novemb eastern standard time
+6	includ document custom guidelin configur ehr secur control support secur reliabl oper includ limit creation modif deactiv user account manag role reset password configur password constraint audit log
+15	 
+6	includ document minim privileg servic protocol ehr function servic
+32	includ document explain error perform messag user administr action requir
+5	includ document item servic php web servic network http ftp proper oper servic includ justif servic protocol inform healthcar facil proper configur network defens firewal router
+60	 
+31	present set patient identifi inform interact patient record includ minimum patient medic record number gender date birth
+6	prohibit user read access audit record user grant explicit protect store audit record unauthor delet prevent modif audit record
+15	 
+35	mean creat outpati prescript durabl item equip requir prescript
+38	 
+38	mean creat outpati prescript detail adequ correct fill administr
+34	mean document descript medic medic purpos medic unknown
+28	mean edit discharg instruct patient
+18	 
+28	mean manag discharg instruct
+18	 
+58	 
+58	mechan manag document clinic requir discharg patient
+18	summari ed visit includ limit arriv time respons provid chief complaint acuiti assign diagnosi disposit discharg admit transfer time disposit diagnost studi treatment medic discharg instruct
+15	author administr capabl read audit inform audit record way audit record manner suitabl user interpret inform capabl generat report base rang date time audit record collect export log text format manner correl base time utc synchron
+50	 
+25	brows search medic therapeut class order medic
+52	 
+6	author administr assign restrict privileg
+46	 
+50	 
+55	 
+111	 
+81	member medic team manag view patient assign care
+88	 
+6	access view print patient data previous admiss document type reason access
+15	addend correct note final retain origin document delet retain audit trail metadata
+32	automat alert provid miss invalid data requir comput dose dose type
+55	display manag assign remov modifi assign medic team individu team member patient
+88	 
+29	display patient wait regist
+31	display number patient admit hospit remain emerg depart
+18	document patient chart action relat test result receiv discharg patient
+58	 
+31	document referr provid facil includ address phone number patient discharg ed
+58	 
+106	generat instruct pertin patient specif problem diagnosi procedur perform
+36	generat report structur clinic administr data intern extern report tool
+61	identifi current physic locat patient entir visit ed includ date time patient enter locat
+41	identifi ident cosign author note record date time origin author identifi signatur
+18	includ discharg summari detail care requir follow return visit time care
+58	 
+7	includ detail care follow return visit time care
+11	includ test procedur result part referr report
+20	 
+21	maintain discret list order medic
+37	manag list follow physician offic clinic
+88	manag display task remain individu member medic team medic team
+88	organ display team individu member assign
+50	overrid mask mask part ehr emerg specif situat scope practic organiz polici jurisdict law overrid requir level author access child abus photograph requir high level author
+80	queri patient form identif
+31	retriev medic record number hospit adt addit identifi data
+116	relat medic allergi medic facilit allergi check decis support medic order
+34	 
+38	send current medic list discharg medic patient home medic medic prescrib discharg outpati document sourc physician offic emr health inform exchang hie
+58	 
+30	store retriev demograph inform discret data
+30	store lab result data element receiv electron interfac patient record
+36	 
+37	 
+2	support integr hospit system facilit patient registr ed care process inform minimum retriev hospit inform system patient date birth gender
+37	 
+15	support log common audit engin schema transport audit log specif ihe audit trail node authent atna profil
+38	support medic record entri date author identifi law regul hospit polici authent write signatur electron signatur comput key
+41	 
+53	 
+37	support protect integr protect health inform phi deliv internet open network hash open protocol tl ssl ipsec xml digit signatur successor
+6	support remov user privileg delet user purpos criterion remov user privileg maintain histori user
+45	 
+54	 
+15	support reconstruct user step document encount audit function includ captur multipl author success author alter prior author inform interrupt document incomplet note addit alter complet note
+34	updat medic list prescrib medic
+6	detect inact interact session prevent view access session termin session initi session lock remain effect user reestablish access identif authent procedur inact timeout configur
+63	 
+12	prior user login display configur notic warn access author user
+6	 
+50	 
+58	hie request summari patient record data document hitsp transact packag manag share document updat ihe ihe xca
+15	secur interconnect system hie support audit log activ occur interconnect system
+6	hie record request author author control
+15	hie conduct regular audit
+67	 
+15	hie creat audit record password
+6	hie remot access control
+65	 
+66	 
+67	 
+68	 
+5	hie access view medic histori phr hitsp interoper specif ccd ihe
+5	hie perform role document consum document sourc document repositori document registri patient ident sourc document hitsp transact packag manag share document updat ihe ihe xca hitsp compon registr summari medic histori specif continu care document ccd healthcar summari document updat hitsp
+5	hie perform role sender receiv clinic laboratori result hitsp compon lab messag compon ehr lab terminolog
+20	 
+20	hie perform role sender receiv clinic laboratori result cda hitsp compon lab report document structur content terminolog hitsp compon ehr lab terminolog
+5	hie perform role sender receiv clinic laboratori result cda hitsp compon lab report document structur content terminolog hitsp compon lab messag compon ehr lab terminolog
+20	 
+5	hie perform role sender receiv encount document document hitsp compon encount document
+5	hie perform role sender receiv encount messag document hitsp compon encount messag
+5	hie perform role sender receiv radiolog messag document hitsp compon radiolog messag
+5	hie perform role sender receiv resourc util messag document hitsp compon resourc util messag
+35	hie respond request prescript chang pharmaci ncpdp script rxchg chgres
+35	hie send cancel prescript messag pharmaci ncpdp script canrx canr
+35	hie send electron prescript pharmaci ncpdp script newrx
+5	hie send receiv ccd healthcar summari document updat hitsp
+16	hie send electron prescript pharmaci includ structur cod sig instruct ncpdp script
+35	 
+30	hie capabl collect store transmit inform patient design person health inform
+60	hie implement firewal protect prevent unauthor access
+5	hie perform translat ncpdp eprescrib messag eprescrib messag allow medicar part deliveri system communic retail pharmaci
+6	hie mean establish effect date expir date end user author access inform hie
+50	 
+5	hie sender data hie evid receipt inform hitsp lab transact criterion consid meet establish secur peer peer communic
+5	hie requir send system evid origin inform evid verifi hie lab transact criterion consid meet establish secur peer peer communic
+1	hie support consum request receiv access disclosur report identifi hie user view updat exchang access clinic data
+1	access data function exceed hie access user type role
+6	 
+45	 
+50	 
+55	 
+51	send user ident inform hie hie identifi uniqu user ident send hie ensur uniqu hie
+78	 
+7	support identif origin sourc author document origin prior encount bring current encount function tool exampl templat default creat encount note mechan retain edit trail portion note
+28	admiss discharg hospit permit clinician design home medic continu discontinu
+28	admiss discharg chang level care hospit stay captur provid signatur medic reconcili complet
+18	 
+28	admiss discharg chang level care retain histori medic reconcili includ prior medic review medic medic order signatur provid complet review subsequ review
+58	discharg communic current weight includ date time measur provid care
+28	discharg communic discharg medic allergi provid care
+18	 
+58	 
+77	chang level care icu surgeri discharg display prior activ medic order provid review write order
+27	order type captur display ident user date time order sign renew modifi discontinu
+20	medic requir consider laboratori test result dose check inappropri dose inform clinician order
+30	assur secur polici enforc risk mitig defin identifi secur relev event data collect communic determin polici regul risk analysi mechan determin record format support analyt report need
+115	facil make custom knowledg base custom overwrit futur upgrad
+16	creat rule alert includ access trigger cod structur data databas
+54	 
+3	support allergi inform clinic system softwar modul
+6	prevent sensit diagnosi view print access user privileg
+85	 
+3	capabl produc busi version clinic document stamp entri method creation entri includ limit direct entri integr hardwar keyboard mous recognit default inform document form templat object includ user stamp origin author forward previous note content includ user stamp origin author extern
+116	capabl time notif order dispens administ medic manufactur fda recal discontinu
+15	author administr set inclus exclus audit event base organiz polici oper
+50	 
+16	import industri standard cod scheme cpt snome
+108	 
+6	restrict access individu order set user role depart
+45	 
+53	 
+110	 
+111	 
+19	clinician identifi display due overdu order immun
+77	display individu order order set order detail clinician review
+6	hospit design access individu order user role depart
+45	 
+52	 
+53	 
+41	provid redirect notif order requir signatur provid
+98	 
+116	appli decis support order order set order write individu
+15	audit receipt document captur retain author sourc document
+55	 
+31	identifi patient specif medic
+89	 
+31	demonstr generat emb transact id track number patient chart output export uniqu instanc patient chart print electron communic export
+38	hospit configur order requir
+41	 
+32	hospit order requir
+35	 
+38	 
+41	 
+41	order provid rout order order activ
+7	defin time medic order singl encount includ design start date stop date time administ unschedul medic remain visibl activ order
+28	design order set futur date activ
+65	document manual method verifi right inform bar code work bar code reader work
+45	prohibit verbal order user role
+7	record date time minut consent refus deferr status relat administr immun time encount includ discret data element decis decid status decid parent legal guardian medic power attorney event refus immun record multipl discret reason vaccin refus
+7	repeat entir order set patient previous encount encount
+116	report alert notif provid respons occur medic order process place modifi cancel
+34	report order nonformulari medic
+5	transmit clinic inform inform system standard retain level cod structur clinic data architectur
+16	 
+6	capac author entiti access ehr agre part identifi audit subject authent author access control function
+50	 
+15	traceabl audit path clinic document substanti inform
+37	access point task complet chart refer inform clinic guidelin protocol administr polici practic
+74	interact alert time medic
+25	brows search drug therapeut class order medic
+52	 
+116	action alert select recommend altern alert return user previous place order
+109	identifi patient status activ admit patient inact discharg patient
+20	guidanc order medic requir consider laboratori test result dose
+26	clinician save frequent approv hospit order set favorit facilit retriev order
+26	clinician save frequent institut approv order order set favorit prefer facilit retriev order
+27	cosign order retain display ident provid order
+27	cosign order retain display ident order cosign provid
+6	hospit defin user role access order set manag
+45	 
+51	 
+52	 
+74	hospit exclud therapeut categori drug pair interact therapeut overlap check
+19	immun administr record print
+19	inform clinician immun recommend cdc schedul
+74	accept updat drug interact databas
+13	access order patient view
+1	access refer inform
+74	alert user time medic drug interact allergi formulari check perform uncod medic free text medic
+28	entri order activ futur date time includ admiss order discharg order order
+19	amend immun administr document includ part legal medic record
+74	appli interact check order order set order individu
+52	assign clinician team team defin group clinician share respons cover group patient
+88	 
+16	associ order type includ medic order relat clinic problem diagnosi code descript
+38	attach comment individu schedul dose includ part legal medic record
+19	captur reaction specif immun
+74	captur maintain reason overrid interact warn trigger time medic
+7	captur maintain discret data element ident provid specif patient encount
+16	captur maintain discret data code descript order type includ order
+19	captur immun administr detail discret data includ immun type dose date time administr rout site lot number expir date manufactur user id
+31	 
+19	captur discret field reaction specif immun
+116	chang order medic direct medic list clinic decis support alert interact check occur order entri occur
+74	check current medic order drug allergi allergi document
+30	 
+74	check potenti interact medic current medic alert user time medic potenti interact exist
+34	configur order order set default order detail
+19	display ccd document subset hitsp specif medic immun histori modul file intact document ehr
+19	display ccd document subset hitsp specif medic immun histori modul file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+3	display ccd document subset hitsp specif registr modul file intact document ehr import discret data entri structur form patient record cod data present maintain map local
+106	display view problem diagnosi list
+44	display select secondari corollari order recommend conjunct primari order
+77	display home medic provid review medic reconcili write admiss order
+31	display patient identif number age date birth order screen
+20	display relev laboratori test result enter order
+31	display patient take medic
+19	display date time immun dose administ
+38	display order date time rout administr dose schedul medic
+13	display patient weight indic patient weight record medic order screen
+31	 
+74	display demand potenti allergi interact interact current medic
+19	document clinic assess pertin immun administr
+34	document complex medic order includ dose base physic status laboratori valu
+74	enter structur respons overrid warn
+30	enter vaccin dose schedul advanc offici cdc schedul updat alert provid due
+3	generat format valid hitsp document subset condit subset modul declar templat full level structur entri discret field narrat text hitsp standard
+3	generat format valid hitsp document subset medic immun histori modul declar templat full level structur entri discret field narrat text hitsp standard
+19	 
+3	generat format valid hitsp document subset registr modul declar templat full level structur entri discret field narrat text hitsp standard
+55	generat format level ccd document narrat section conform hitsp specif allergi content inform
+19	generat format level ccd document narrat section conform hitsp specif medic immun histori inform modul
+46	 
+46	generat format level ccd document narrat section conform hitsp specif registr subset
+55	 
+10	generat clinic clinician respons patient care base rule
+20	includ order set order type includ limit medic laboratori test imag studi procedur referr
+34	 
+19	immun administr
+34	medic order medic screen alert medic administr
+74	inform clinician potenti interact
+16	maintain code list medic includ uniqu identifi medic
+72	 
+16	map common term synonym defin nomenclatur eas codifi problem select
+38	notifi order clinician order requir signatur verbal telephon order signatur
+41	 
+98	permit order clinician forward current futur expir order notif clinician
+25	present medic administ select rang
+106	print list
+34	print order order type
+11	access view capabl relev lab result medic order administr
+115	access test procedur instruct custom end user
+6	 
+44	renew exist medic order requir order inform
+3	 
+106	requir problem diagnosi order compon
+35	respond request prescript chang pharmaci
+31	search patient record identifi individu patient specif problem diagnosi
+25	select order detail includ strength rout frequenc comment
+35	send cancel prescript messag pharmaci
+80	send queri coordin patient identif
+35	send electron prescript discharg medic allergi ncpdp script newrx
+16	send medic order updat pharmaci util code medic
+16	send text cod allergi inform electron prescript ncpdp script newrx free text field messag drug segment dru
+109	separ display activ problem problem
+74	set elaps time paramet patient locat purpos duplic order check
+74	set elaps time paramet purpos duplic order check
+32	sign chart entri requir
+2	support option transact document sourc actor ihe iti integr healthcar enterpris infrastructur framework
+37	 
+16	updat file industri standard cod scheme cpt snome time interv order file current
+108	 
+19	updat refer immun schedul guidelin demand reason includ limit updat extern guidelin note provid updat immun schedul vaccin add document grid updat analysi miss due immun updat
+19	view immun administr histori includ clinician date time
+12	view test result medic administr
+11	 
+20	 
+12	view test result order process
+116	 
+11	 
+20	 
+19	view immun order write administr
+74	view rational drug interact alert
+30	time medic alert user base result laboratori test patient increas risk advers effect medic
+30	allergi document check potenti interact allergi patient current medic alert user interact exist
+55	hospit assign level medic check base user role user depart specialti
+6	identifi user access view print patient data previous admiss offic encount document type identifi person reason access
+31	 
+15	ident user print problem diagnosi list audit report retain audit trail
+15	requir document audit support function vendor provid user guid support document includ identifi retrospect reconstruct data element audit log includ date time
+32	 
+37	support proof integr origin document manner verifi parti support standard identifi recommend health inform technolog standard panel
+15	support nation provid identifi npi ehr audit log identifi individu provid situat npi individu singl uniqu intern provid identifi assign
+19	synchron immun histori public health immun registri applic law regul
+15	export allergi enter wrong patient correct patient record audit trail creat incorrect correct patient record
+15	export medic enter wrong patient correct patient record audit trail creat incorrect correct patient record
+31	 
+15	export problem enter wrong patient correct patient record audit trail creat incorrect correct patient record
+30	notifi receiv depart order action renew modifi discontinu
+15	audit log remain oper oper user function oper unavoid technic circumst softwar problem technic failur full storag capac delet alter content audit log allow user support output version audit log transmiss print export show detail event
